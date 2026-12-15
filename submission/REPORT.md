@@ -59,6 +59,7 @@
 ## 4. Kết quả kiểm thử (`tests/verify.py` & 3 lần `tests/acceptance_test.py`)
 
 - `python tests/verify.py --cp all`: **`[PASS]` CP1, CP2, CP3, CP4, CP5, CP6** (chi tiết tại [`evidence/cp1-core.txt`](../evidence/cp1-core.txt), [`cp4-mcp-a2a.txt`](../evidence/cp4-mcp-a2a.txt), [`cp5-agent.txt`](../evidence/cp5-agent.txt), [`cp6-observability.txt`](../evidence/cp6-observability.txt)).
+- Kiểm chứng dựng từ volume trống (`python scripts/cli.py clean && up && verify && test`): toàn bộ 22 container lên `healthy`, tự nạp Gold (`gold_v=0`) & Qdrant `docs` (`42` điểm), pass `CP1–CP6` và `11/11` kiểm tra chấp nhận trong `3m45s`.
 - 3 lần chạy liên tiếp bộ chấp nhận ([`evidence/cp7-acceptance-3x.txt`](../evidence/cp7-acceptance-3x.txt)):
 
 | Lần chạy | Thời điểm | Kết quả | Ghi chú thực tế |
@@ -88,8 +89,12 @@
 
 ## 7. Quan sát (Observability)
 - **Prometheus (`127.0.0.1:28106`)**: **10/10** target ở trạng thái `up` (`agent-api`, `litellm` ở `/metrics/`, `mcp-data`, `mcp-knowledge`, `mcp-actions`, `pipeline`, `research-agent`, `sandbox-runner`, `qdrant`, `prometheus`); nạp `7` rule (2 recording + 5 alert trong `slo.yaml`, `PipelineStalled` dùng nhịp tim bước `bronze`).
-- **Grafana (`127.0.0.1:28105`)**: datasource `Prometheus` provisioning tự động; dashboard `capstone-day28` có **14 panel** (`>= 12` panel theo yêu cầu).
-- **Langfuse (`127.0.0.1:28109`)**: xác nhận qua API `/api/public/traces?name=agent-chat` có trace `agent-chat` với `sessionId = <user>:<thread>` (`analyst:th-...`, `analyst:restart-...`), kèm trace từ LiteLLM. *(Đính kèm ảnh chụp màn hình Grafana và Langfuse trước khi nộp LMS.)*
+- **Grafana (`127.0.0.1:28105`)**: datasource `Prometheus` provisioning tự động; dashboard `capstone-day28` có **16 panel** (`>= 12` panel theo yêu cầu), cả 16/16 panel đều có dữ liệu thực tế:
+  - ![Grafana Top Panels](grafana-top.png)
+  - ![Grafana Bottom Panels](grafana-bottom.png)
+- **Langfuse (`127.0.0.1:28109`)**: xác nhận qua API `/api/public/traces?name=agent-chat` và giao diện Web có đầy đủ trace `agent-chat` (`sessionId = <user>:<thread>`, ví dụ `analyst:th-7a7d80d3db8f`) với các span `LangGraph -> agent -> tools` (`read_crm`, `read_erp`, `query_gold`, `search_documents`), kèm `120` trace `litellm-acompletion`, không lộ khóa/mật khẩu:
+  - ![Langfuse Traces List](langfuse-traces.png)
+  - ![Langfuse Trace Detail](langfuse-trace-detail.png)
 
 ---
 
@@ -116,7 +121,6 @@
 - **Runtime sandbox**: chạy `runc` cứng hóa trên Windows 11 WSL2 (không dùng được gVisor `runsc` của Linux nên không tính phần cộng gVisor).
 - **MCP routing qua LiteLLM `/mcp`**: `agent-api` hiện gọi trực tiếp từng MCP server (`mcp-data:8000/mcp`, `mcp-knowledge:8000/mcp`, `mcp-actions:8000/mcp`) thay vì đi qua `litellm:4000/mcp`; RBAC 2 lớp vẫn hoạt động đầy đủ nhưng chưa nối traceparent/routing qua `/mcp` của LiteLLM.
 - **Kích hoạt alert `PipelineStalled` thủ công**: đã kiểm tra nạp đúng `slo.yaml` (7 rule) và 10/10 target `up`, chưa chụp log trạng thái chuyển `Firing -> Inactive` khi tắt/mở `pipeline` riêng lẻ.
-- **Ảnh chụp màn hình UI**: cần xuất/chụp thêm ảnh màn hình Grafana (`28105`) và Langfuse (`28109`) lưu vào `submission/` trước giờ nộp LMS.
 
 ---
 
