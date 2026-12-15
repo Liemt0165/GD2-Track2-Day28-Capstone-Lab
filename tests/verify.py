@@ -63,7 +63,11 @@ def check_cp1(env: dict[str, str]) -> list[str]:
     if status_bad != 401:
         errors.append(f"CP1: LiteLLM bad key expected 401, got {status_bad}")
 
-    status_metrics, metrics_body = http_json("GET", "http://127.0.0.1:28108/metrics/")
+    status_metrics, metrics_body = http_json(
+        "GET",
+        "http://127.0.0.1:28108/metrics/",
+        headers={"Authorization": f"Bearer {litellm_key}"},
+    )
     if status_metrics != 200 or "litellm_" not in str(metrics_body):
         errors.append(f"CP1: LiteLLM /metrics/ check failed (status={status_metrics})")
 
