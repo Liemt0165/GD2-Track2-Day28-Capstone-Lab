@@ -58,7 +58,7 @@ Các lệnh quản lý khác: `make status` (trạng thái container), `make sto
 | Thành viên | MSSV | GitHub | Vai chính |
 |---|---|---|---|
 | Nguyễn Thanh Liêm _(Nhóm trưởng)_ | `2A202603358` | `Liemt0165` | Platform (`docker-compose.yml`, `Makefile`, `scripts/`), Observability (Prometheus/Grafana/Langfuse), Bộ test (`verify.py`, `acceptance_test.py`), Tích hợp & Báo cáo |
-| Hiệp | `2A202603382` | `hiepchuvanpc` | Data & Lakehouse (`postgres` init, Debezium CDC, Kafka, MinIO, Qdrant, `pipeline`, Airflow DAGs, bộ sinh dữ liệu & tài liệu) |
+| Chử Văn Hiệp | `2A202603382` | `hiepchuvanpc` | Data & Lakehouse (`postgres` init, Debezium CDC, Kafka, MinIO, Qdrant, `pipeline`, Airflow DAGs, bộ sinh dữ liệu & tài liệu) |
 | Khương Hoàng Nguyên | `2A202603987` | `NguyenGL03` | Gateway, MCP & A2A (`vllm-embedding`, LiteLLM, `shared/` JWT/RBAC, `mcp-data`, `mcp-knowledge`, `mcp-actions`, `research-agent`) |
 | Nguyễn Đức Trọng | `2A202603367` | `trongnguyen104` | Agent API & Sandbox (`agent-api` LangGraph/HITL/Prompt/Langfuse, `sandbox-runner` Docker SDK) |
 
