@@ -1,0 +1,43 @@
+﻿[PASS] CP4
+{
+    "capabilities":  {
+                         "streaming":  true
+                     },
+    "defaultInputModes":  [
+                              "text/plain"
+                          ],
+    "defaultOutputModes":  [
+                               "text/plain",
+                               "application/json"
+                           ],
+    "description":  "Tra cá»©u vÃ  tÃ³m táº¯t chÃ­nh sÃ¡ch ná»i bá» cÃ³ trÃ­ch dáº«n.",
+    "name":  "research-agent",
+    "preferredTransport":  "JSONRPC",
+    "protocolVersion":  "0.3.0",
+    "security":  [
+                     {
+                         "bearer":  [
+
+                                    ]
+                     }
+                 ],
+    "securitySchemes":  {
+                            "bearer":  {
+                                           "scheme":  "bearer",
+                                           "type":  "http"
+                                       }
+                        },
+    "skills":  [
+                   {
+                       "description":  "TÃ¬m tÃ i liá»u vÃ  tÃ³m táº¯t chÃ­nh sÃ¡ch theo cÃ¢u há»i.",
+                       "id":  "policy-research",
+                       "name":  "Tra cá»©u chÃ­nh sÃ¡ch",
+                       "tags":  [
+                                    "policy",
+                                    "research"
+                                ]
+                   }
+               ],
+    "url":  "http://127.0.0.1:28111/",
+    "version":  "1.0.0"
+}

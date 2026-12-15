@@ -639,6 +639,7 @@ services:
       redis:
         condition: service_healthy
     environment:
+      HOSTNAME: "0.0.0.0"
       DATABASE_URL: postgresql://langfuse:${LANGFUSE_DB_PASSWORD}@postgres:5432/langfuse
       NEXTAUTH_URL: http://127.0.0.1:28109
       NEXTAUTH_SECRET: ${LANGFUSE_NEXTAUTH_SECRET}
@@ -694,6 +695,7 @@ services:
       redis:
         condition: service_healthy
     environment:
+      HOSTNAME: "0.0.0.0"
       DATABASE_URL: postgresql://langfuse:${LANGFUSE_DB_PASSWORD}@postgres:5432/langfuse
       SALT: ${LANGFUSE_SALT}
       ENCRYPTION_KEY: ${LANGFUSE_ENCRYPTION_KEY}
