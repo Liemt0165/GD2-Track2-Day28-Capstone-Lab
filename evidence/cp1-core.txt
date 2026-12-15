@@ -1,0 +1,19 @@
+﻿[PASS] CP1
+                             List of installed extensions
+  Name   | Version |   Schema   |                     Description                      
+---------+---------+------------+------------------------------------------------------
+ plpgsql | 1.0     | pg_catalog | PL/pgSQL procedural language
+ vector  | 1.0.0   | public     | vector data type and ivfflat and hnsw access methods
+(2 rows)
+
+   rolname   | rolreplication 
+-------------+----------------
+ agent_app   | f
+ agent_state | f
+ airflow     | f
+ cdc         | t
+ ingest      | f
+ langfuse    | f
+ litellm     | f
+(7 rows)
+

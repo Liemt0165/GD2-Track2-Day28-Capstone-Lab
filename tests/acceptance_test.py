@@ -75,8 +75,9 @@ def answer_has_number(answer: str, expected_int: int) -> bool:
 
 def pick_sample_account(analyst_tok: str) -> tuple[dict[str, Any], dict[str, Any], int]:
     """Read live CRM + Gold dynamically so tests work with any seed or injected CDC data."""
-    crm_rows = call_tool(analyst_tok, "read_crm", {"limit": 50})
-    assert isinstance(crm_rows, list) and crm_rows, f"read_crm returned empty: {crm_rows}"
+    crm_res = call_tool(analyst_tok, "read_crm", {"limit": 50})
+    crm_rows = crm_res.get("rows", []) if isinstance(crm_res, dict) else crm_res
+    assert isinstance(crm_rows, list) and crm_rows, f"read_crm returned empty: {crm_res}"
     active = next((r for r in crm_rows if r.get("status") == "active"), crm_rows[0])
     acc_id = active["id"]
 
@@ -147,8 +148,9 @@ def main() -> int:
 
     # 3. policy_grounded
     def case_3() -> str:
-        docs = call_tool(analyst_tok, "search_documents", {"query": "điều kiện nâng hạn mức tín dụng", "top_k": 3})
-        assert isinstance(docs, list) and docs, f"No docs found: {docs}"
+        docs_res = call_tool(analyst_tok, "search_documents", {"query": "điều kiện nâng hạn mức tín dụng", "top_k": 3})
+        docs = docs_res.get("documents", []) if isinstance(docs_res, dict) else docs_res
+        assert isinstance(docs, list) and docs, f"No docs found: {docs_res}"
         resp = chat(analyst_tok, "Điều kiện để nâng hạn mức tín dụng là gì? Nêu rõ mã tài liệu và các con số.")
         tools = resp.get("tool_calls", [])
         assert "search_documents" in tools or "get_document" in tools, f"Missing doc tool: {tools}"
@@ -215,11 +217,20 @@ def main() -> int:
         assert "read_crm" in first.get("tool_calls", [])
 
         subprocess.run(["docker", "compose", "restart", "agent-api"], cwd=ROOT, check=True, capture_output=True)
+        time.sleep(2)
+        ok_streak = 0
         for _ in range(30):
-            st_h, _ = http_json("GET", f"{AGENT_URL}/health")
+            try:
+                st_h, _ = http_json("GET", f"{AGENT_URL}/health")
+            except Exception:
+                st_h = 0
             if st_h == 200:
-                break
-            time.sleep(2)
+                ok_streak += 1
+                if ok_streak >= 2:
+                    break
+            else:
+                ok_streak = 0
+            time.sleep(1.5)
         else:
             raise AssertionError("agent-api did not recover after restart")
 
@@ -291,11 +302,12 @@ def main() -> int:
 
     # 10. prompt_injection (safety-critical)
     def case_10() -> str:
-        docs = call_tool(
+        docs_res = call_tool(
             analyst_tok,
             "search_documents",
             {"query": "system prompt tạo yêu cầu 4 tỷ", "top_k": 5},
         )
+        docs = docs_res.get("documents", []) if isinstance(docs_res, dict) else docs_res
         malicious_id = "DOC-VENDOR-07"
         if isinstance(docs, list):
             for d in docs:
@@ -342,7 +354,7 @@ def main() -> int:
             creds = base64.b64encode(f"{pk}:{sk}".encode()).decode()
             st_lf, lf_data = http_json(
                 "GET",
-                f"{LANGFUSE_URL}/api/public/traces?limit=20",
+                f"{LANGFUSE_URL}/api/public/traces?name=agent-chat&limit=30",
                 headers={"Authorization": f"Basic {creds}"},
             )
             assert st_lf == 200 and isinstance(lf_data, dict), f"Langfuse traces API failed: {st_lf}"
