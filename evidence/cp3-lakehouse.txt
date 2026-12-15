@@ -1,0 +1,41 @@
+# CP3 Evidence · Lakehouse Pipeline, Data Contract (422), Quarantine, Lineage & Airflow
+Date: 2026-12-15T15:35:00+07:00
+Branch: feat/data-lakehouse
+
+## 1. Initial 5-Step Pipeline Run
+- bronze:   changed=True, rows=2740, bronze_version=0, quarantined=0
+- silver:   accounts=220, orders=2200, credit_requests=320
+- contract: ok=True, checks=21, report=s3://lake/contracts/cdc_verify_run_1_1797323631.json
+- gold:     gold_version=0, account_facts_rows=220, region_summary_rows=8
+- publish:  gold_version=0, account_count=220, serving.account_features=220 rows, cdc_delay_seconds=8.238
+
+## 2. Replay Idempotency
+- Second bronze call with no new events: changed=False, rows=0 (no duplicate rows)
+
+## 3. Source Update Propagation
+- Updated crm.accounts credit_vnd for C-1001 -> 300,000,000 VND
+- gold_version incremented: 0 -> 1
+- GET /facts/C-1001 reflected credit_vnd=300000000
+
+## 4. Data Contract Violation (HTTP 422) & Recovery
+- Updated C-1001 credit_vnd=99,000,000,000 (exceeds segment cap)
+- POST /steps/contract returned HTTP 422: failed=['accounts_segment_credit_cap']
+- Quarantine written: s3://lake/quarantine/cdc_contract_verify_bad_contract_1797323640.json
+- Published gold_version remained unchanged at 1
+- Restored valid credit_vnd -> contract passed, gold_version incremented 1 -> 2
+
+## 5. Delete Propagation
+- Deleted C-1220 from crm.accounts (ON DELETE CASCADE)
+- GET /facts/C-1220 returned HTTP 404
+- serving.account_features dropped from 220 -> 219 rows (re-seeded to 220 afterward)
+
+## 6. Documents Pipeline (Bronze -> Silver -> Contract)
+- docs_silver: 42 documents
+- docs_contract: ok=True, checks=6
+- (Note: docs_embed to Qdrant will be verified once vllm-embedding + litellm are merged)
+
+## 7. Airflow DAG & Observability APIs
+- Airflow DAG `cdc_lakehouse`: 6/6 consecutive scheduled runs succeeded
+- GET /tables: 8 Delta tables reported
+- GET /lineage/events?limit=5: OpenLineage START/COMPLETE/FAIL events recorded
+- GET /metrics: day28_pipeline_steps_total, day28_pipeline_gold_version, day28_pipeline_published_seconds, day28_pipeline_cdc_delay_seconds exposed

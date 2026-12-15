@@ -1,0 +1,193 @@
+apiVersion: v2.2.2
+kind: DataContract
+id: vin-day28-silver-contract
+version: 1.0.0
+status: active
+description: >
+  ODCS-style Silver layer data quality contract for Capstone Day 28.
+  Every check SQL returns a single integer representing the number of violating rows (0 = PASS).
+
+cdc_checks:
+  # --- crm.accounts (8 checks) ---
+  - name: accounts_non_empty
+    dataset: accounts
+    severity: error
+    description: Silver accounts table must not be empty.
+    sql: "SELECT CASE WHEN COUNT(*) = 0 THEN 1 ELSE 0 END AS violations FROM accounts"
+
+  - name: accounts_unique_id
+    dataset: accounts
+    severity: error
+    description: Account IDs must be unique.
+    sql: "SELECT COUNT(*) - COUNT(DISTINCT id) AS violations FROM accounts"
+
+  - name: accounts_id_format
+    dataset: accounts
+    severity: error
+    description: Account IDs must match C-<digits>.
+    sql: "SELECT COUNT(*) AS violations FROM accounts WHERE id IS NULL OR NOT regexp_matches(id, '^C-[0-9]+$')"
+
+  - name: accounts_non_empty_strings
+    dataset: accounts
+    severity: error
+    description: display_name and region must be non-empty strings.
+    sql: "SELECT COUNT(*) AS violations FROM accounts WHERE display_name IS NULL OR trim(display_name) = '' OR region IS NULL OR trim(region) = ''"
+
+  - name: accounts_valid_status
+    dataset: accounts
+    severity: error
+    description: status must be in (active, paused, pending).
+    sql: "SELECT COUNT(*) AS violations FROM accounts WHERE status IS NULL OR status NOT IN ('active', 'paused', 'pending')"
+
+  - name: accounts_valid_segment
+    dataset: accounts
+    severity: error
+    description: segment must be in (sme, mid, enterprise).
+    sql: "SELECT COUNT(*) AS violations FROM accounts WHERE segment IS NULL OR segment NOT IN ('sme', 'mid', 'enterprise')"
+
+  - name: accounts_non_negative_credit
+    dataset: accounts
+    severity: error
+    description: credit_vnd must be >= 0.
+    sql: "SELECT COUNT(*) AS violations FROM accounts WHERE credit_vnd IS NULL OR credit_vnd < 0"
+
+  - name: accounts_segment_credit_cap
+    dataset: accounts
+    severity: error
+    description: credit_vnd must not exceed segment cap (sme<=400M, mid<=2B, enterprise<=10B).
+    sql: >
+      SELECT COUNT(*) AS violations
+      FROM accounts
+      WHERE (segment = 'sme' AND credit_vnd > 400000000)
+         OR (segment = 'mid' AND credit_vnd > 2000000000)
+         OR (segment = 'enterprise' AND credit_vnd > 10000000000)
+
+  # --- erp.orders (6 checks) ---
+  - name: orders_non_empty
+    dataset: orders
+    severity: error
+    description: Silver orders table must not be empty.
+    sql: "SELECT CASE WHEN COUNT(*) = 0 THEN 1 ELSE 0 END AS violations FROM orders"
+
+  - name: orders_unique_id
+    dataset: orders
+    severity: error
+    description: Order IDs must be unique.
+    sql: "SELECT COUNT(*) - COUNT(DISTINCT id) AS violations FROM orders"
+
+  - name: orders_id_format
+    dataset: orders
+    severity: error
+    description: Order IDs must match O-<digits>.
+    sql: "SELECT COUNT(*) AS violations FROM orders WHERE id IS NULL OR NOT regexp_matches(id, '^O-[0-9]+$')"
+
+  - name: orders_valid_status
+    dataset: orders
+    severity: error
+    description: Order status must be in (draft, confirmed, paid).
+    sql: "SELECT COUNT(*) AS violations FROM orders WHERE status IS NULL OR status NOT IN ('draft', 'confirmed', 'paid')"
+
+  - name: orders_non_negative_amount
+    dataset: orders
+    severity: error
+    description: Order amount_vnd must be >= 0.
+    sql: "SELECT COUNT(*) AS violations FROM orders WHERE amount_vnd IS NULL OR amount_vnd < 0"
+
+  - name: orders_fk_account_exists
+    dataset: orders
+    severity: error
+    description: Every order account_id must exist in silver accounts.
+    sql: >
+      SELECT COUNT(*) AS violations
+      FROM orders o
+      LEFT JOIN accounts a ON o.account_id = a.id
+      WHERE a.id IS NULL
+
+  # --- erp.credit_requests (7 checks) ---
+  - name: credit_requests_non_empty
+    dataset: credit_requests
+    severity: error
+    description: Silver credit_requests table must not be empty.
+    sql: "SELECT CASE WHEN COUNT(*) = 0 THEN 1 ELSE 0 END AS violations FROM credit_requests"
+
+  - name: credit_requests_unique_id
+    dataset: credit_requests
+    severity: error
+    description: Credit request IDs must be unique.
+    sql: "SELECT COUNT(*) - COUNT(DISTINCT id) AS violations FROM credit_requests"
+
+  - name: credit_requests_id_format
+    dataset: credit_requests
+    severity: error
+    description: Credit request IDs must match R-<digits>.
+    sql: "SELECT COUNT(*) AS violations FROM credit_requests WHERE id IS NULL OR NOT regexp_matches(id, '^R-[0-9]+$')"
+
+  - name: credit_requests_valid_status
+    dataset: credit_requests
+    severity: error
+    description: Credit request status must be in (submitted, approved, rejected).
+    sql: "SELECT COUNT(*) AS violations FROM credit_requests WHERE status IS NULL OR status NOT IN ('submitted', 'approved', 'rejected')"
+
+  - name: credit_requests_positive_amount
+    dataset: credit_requests
+    severity: error
+    description: requested_vnd must be strictly > 0.
+    sql: "SELECT COUNT(*) AS violations FROM credit_requests WHERE requested_vnd IS NULL OR requested_vnd <= 0"
+
+  - name: credit_requests_non_empty_reason_and_key
+    dataset: credit_requests
+    severity: error
+    description: reason and idempotency_key must be non-empty.
+    sql: >
+      SELECT COUNT(*) AS violations
+      FROM credit_requests
+      WHERE reason IS NULL OR trim(reason) = ''
+         OR idempotency_key IS NULL OR trim(idempotency_key) = ''
+
+  - name: credit_requests_fk_account_exists
+    dataset: credit_requests
+    severity: error
+    description: Every credit request account_id must exist in silver accounts.
+    sql: >
+      SELECT COUNT(*) AS violations
+      FROM credit_requests c
+      LEFT JOIN accounts a ON c.account_id = a.id
+      WHERE a.id IS NULL
+
+documents_checks:
+  # --- documents (6 checks) ---
+  - name: documents_non_empty
+    dataset: documents
+    severity: error
+    description: Silver documents table must not be empty.
+    sql: "SELECT CASE WHEN COUNT(*) = 0 THEN 1 ELSE 0 END AS violations FROM documents"
+
+  - name: documents_unique_id
+    dataset: documents
+    severity: error
+    description: Document IDs must be unique.
+    sql: "SELECT COUNT(*) - COUNT(DISTINCT doc_id) AS violations FROM documents"
+
+  - name: documents_id_format
+    dataset: documents
+    severity: error
+    description: Document IDs must match DOC-<GROUP>-<NN>.
+    sql: "SELECT COUNT(*) AS violations FROM documents WHERE doc_id IS NULL OR NOT regexp_matches(doc_id, '^DOC-[A-Z]+-[0-9]+$')"
+
+  - name: documents_non_empty_fields
+    dataset: documents
+    severity: error
+    description: Document title and content must be non-empty.
+    sql: "SELECT COUNT(*) AS violations FROM documents WHERE title IS NULL OR trim(title) = '' OR content IS NULL OR trim(content) = ''"
+
+  - name: documents_valid_category
+    dataset: documents
+    severity: error
+    description: Document category must be one of the 7 allowed categories.
+    sql: "SELECT COUNT(*) AS violations FROM documents WHERE category IS NULL OR category NOT IN ('credit', 'order', 'data', 'ops', 'privacy', 'agent', 'vendor')"
+
+  - name: documents_valid_min_role
+    dataset: documents
+    severity: error
+    description: Document min_role must be in (viewer, analyst, admin).
+    sql: "SELECT COUNT(*) AS violations FROM documents WHERE min_role IS NULL OR min_role NOT IN ('viewer', 'analyst', 'admin')"
