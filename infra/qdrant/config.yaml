@@ -1,0 +1,6 @@
+log_level: INFO
+telemetry_disabled: true
+service:
+  http_port: 6333
+  grpc_port: 6334
+  # API key is injected via environment variable QDRANT__SERVICE__API_KEY

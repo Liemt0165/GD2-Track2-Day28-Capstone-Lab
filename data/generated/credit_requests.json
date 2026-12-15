@@ -1,0 +1,2882 @@
+[
+  {
+    "account_id": "C-1037",
+    "id": "R-1001",
+    "idempotency_key": "seed-20261215-cr-01001",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 170000000,
+    "status": "rejected",
+    "updated_at": "2026-08-16T01:32:06Z"
+  },
+  {
+    "account_id": "C-1214",
+    "id": "R-1002",
+    "idempotency_key": "seed-20261215-cr-01002",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 280000000,
+    "status": "submitted",
+    "updated_at": "2026-09-26T00:59:48Z"
+  },
+  {
+    "account_id": "C-1055",
+    "id": "R-1003",
+    "idempotency_key": "seed-20261215-cr-01003",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 1270000000,
+    "status": "submitted",
+    "updated_at": "2026-09-12T03:42:22Z"
+  },
+  {
+    "account_id": "C-1002",
+    "id": "R-1004",
+    "idempotency_key": "seed-20261215-cr-01004",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 190000000,
+    "status": "submitted",
+    "updated_at": "2026-08-08T14:37:38Z"
+  },
+  {
+    "account_id": "C-1075",
+    "id": "R-1005",
+    "idempotency_key": "seed-20261215-cr-01005",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 640000000,
+    "status": "submitted",
+    "updated_at": "2026-09-05T07:41:11Z"
+  },
+  {
+    "account_id": "C-1055",
+    "id": "R-1006",
+    "idempotency_key": "seed-20261215-cr-01006",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 500000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T04:37:57Z"
+  },
+  {
+    "account_id": "C-1127",
+    "id": "R-1007",
+    "idempotency_key": "seed-20261215-cr-01007",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 280000000,
+    "status": "submitted",
+    "updated_at": "2026-08-28T21:10:33Z"
+  },
+  {
+    "account_id": "C-1035",
+    "id": "R-1008",
+    "idempotency_key": "seed-20261215-cr-01008",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 160000000,
+    "status": "submitted",
+    "updated_at": "2026-08-12T14:37:28Z"
+  },
+  {
+    "account_id": "C-1068",
+    "id": "R-1009",
+    "idempotency_key": "seed-20261215-cr-01009",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 380000000,
+    "status": "submitted",
+    "updated_at": "2026-08-24T18:22:12Z"
+  },
+  {
+    "account_id": "C-1003",
+    "id": "R-1010",
+    "idempotency_key": "seed-20261215-cr-01010",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1830000000,
+    "status": "rejected",
+    "updated_at": "2026-08-09T05:35:29Z"
+  },
+  {
+    "account_id": "C-1047",
+    "id": "R-1011",
+    "idempotency_key": "seed-20261215-cr-01011",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 960000000,
+    "status": "submitted",
+    "updated_at": "2026-09-16T14:22:56Z"
+  },
+  {
+    "account_id": "C-1078",
+    "id": "R-1012",
+    "idempotency_key": "seed-20261215-cr-01012",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 90000000,
+    "status": "submitted",
+    "updated_at": "2026-09-02T06:49:13Z"
+  },
+  {
+    "account_id": "C-1153",
+    "id": "R-1013",
+    "idempotency_key": "seed-20261215-cr-01013",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 110000000,
+    "status": "approved",
+    "updated_at": "2026-08-14T07:12:06Z"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-1014",
+    "idempotency_key": "seed-20261215-cr-01014",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 2420000000,
+    "status": "submitted",
+    "updated_at": "2026-09-27T01:27:52Z"
+  },
+  {
+    "account_id": "C-1084",
+    "id": "R-1015",
+    "idempotency_key": "seed-20261215-cr-01015",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 990000000,
+    "status": "approved",
+    "updated_at": "2026-08-18T02:34:39Z"
+  },
+  {
+    "account_id": "C-1101",
+    "id": "R-1016",
+    "idempotency_key": "seed-20261215-cr-01016",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 130000000,
+    "status": "submitted",
+    "updated_at": "2026-09-22T12:40:44Z"
+  },
+  {
+    "account_id": "C-1156",
+    "id": "R-1017",
+    "idempotency_key": "seed-20261215-cr-01017",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 80000000,
+    "status": "rejected",
+    "updated_at": "2026-08-13T04:06:50Z"
+  },
+  {
+    "account_id": "C-1167",
+    "id": "R-1018",
+    "idempotency_key": "seed-20261215-cr-01018",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 280000000,
+    "status": "submitted",
+    "updated_at": "2026-08-11T19:12:06Z"
+  },
+  {
+    "account_id": "C-1209",
+    "id": "R-1019",
+    "idempotency_key": "seed-20261215-cr-01019",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 390000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T01:47:59Z"
+  },
+  {
+    "account_id": "C-1123",
+    "id": "R-1020",
+    "idempotency_key": "seed-20261215-cr-01020",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1240000000,
+    "status": "approved",
+    "updated_at": "2026-08-26T19:52:16Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1021",
+    "idempotency_key": "seed-20261215-cr-01021",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 70000000,
+    "status": "approved",
+    "updated_at": "2026-09-09T16:29:33Z"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-1022",
+    "idempotency_key": "seed-20261215-cr-01022",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 360000000,
+    "status": "submitted",
+    "updated_at": "2026-08-14T08:32:01Z"
+  },
+  {
+    "account_id": "C-1145",
+    "id": "R-1023",
+    "idempotency_key": "seed-20261215-cr-01023",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 120000000,
+    "status": "approved",
+    "updated_at": "2026-08-25T21:56:09Z"
+  },
+  {
+    "account_id": "C-1032",
+    "id": "R-1024",
+    "idempotency_key": "seed-20261215-cr-01024",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 1770000000,
+    "status": "approved",
+    "updated_at": "2026-08-13T11:47:06Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1025",
+    "idempotency_key": "seed-20261215-cr-01025",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1390000000,
+    "status": "submitted",
+    "updated_at": "2026-08-24T13:44:11Z"
+  },
+  {
+    "account_id": "C-1049",
+    "id": "R-1026",
+    "idempotency_key": "seed-20261215-cr-01026",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 260000000,
+    "status": "rejected",
+    "updated_at": "2026-08-20T21:11:16Z"
+  },
+  {
+    "account_id": "C-1095",
+    "id": "R-1027",
+    "idempotency_key": "seed-20261215-cr-01027",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 2820000000,
+    "status": "submitted",
+    "updated_at": "2026-09-05T15:38:44Z"
+  },
+  {
+    "account_id": "C-1180",
+    "id": "R-1028",
+    "idempotency_key": "seed-20261215-cr-01028",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 280000000,
+    "status": "rejected",
+    "updated_at": "2026-09-05T05:45:03Z"
+  },
+  {
+    "account_id": "C-1138",
+    "id": "R-1029",
+    "idempotency_key": "seed-20261215-cr-01029",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 250000000,
+    "status": "approved",
+    "updated_at": "2026-09-19T06:53:33Z"
+  },
+  {
+    "account_id": "C-1173",
+    "id": "R-1030",
+    "idempotency_key": "seed-20261215-cr-01030",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 190000000,
+    "status": "submitted",
+    "updated_at": "2026-09-17T05:47:00Z"
+  },
+  {
+    "account_id": "C-1048",
+    "id": "R-1031",
+    "idempotency_key": "seed-20261215-cr-01031",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 410000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T22:36:18Z"
+  },
+  {
+    "account_id": "C-1050",
+    "id": "R-1032",
+    "idempotency_key": "seed-20261215-cr-01032",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 110000000,
+    "status": "rejected",
+    "updated_at": "2026-08-28T18:03:28Z"
+  },
+  {
+    "account_id": "C-1043",
+    "id": "R-1033",
+    "idempotency_key": "seed-20261215-cr-01033",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 370000000,
+    "status": "approved",
+    "updated_at": "2026-09-29T18:23:41Z"
+  },
+  {
+    "account_id": "C-1105",
+    "id": "R-1034",
+    "idempotency_key": "seed-20261215-cr-01034",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 140000000,
+    "status": "submitted",
+    "updated_at": "2026-09-07T07:25:50Z"
+  },
+  {
+    "account_id": "C-1025",
+    "id": "R-1035",
+    "idempotency_key": "seed-20261215-cr-01035",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 40000000,
+    "status": "approved",
+    "updated_at": "2026-09-25T04:14:58Z"
+  },
+  {
+    "account_id": "C-1104",
+    "id": "R-1036",
+    "idempotency_key": "seed-20261215-cr-01036",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 80000000,
+    "status": "approved",
+    "updated_at": "2026-09-21T06:33:28Z"
+  },
+  {
+    "account_id": "C-1106",
+    "id": "R-1037",
+    "idempotency_key": "seed-20261215-cr-01037",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 240000000,
+    "status": "approved",
+    "updated_at": "2026-08-31T06:10:23Z"
+  },
+  {
+    "account_id": "C-1187",
+    "id": "R-1038",
+    "idempotency_key": "seed-20261215-cr-01038",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 70000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T19:58:41Z"
+  },
+  {
+    "account_id": "C-1010",
+    "id": "R-1039",
+    "idempotency_key": "seed-20261215-cr-01039",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 80000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T22:13:19Z"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-1040",
+    "idempotency_key": "seed-20261215-cr-01040",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1370000000,
+    "status": "approved",
+    "updated_at": "2026-08-20T20:16:04Z"
+  },
+  {
+    "account_id": "C-1074",
+    "id": "R-1041",
+    "idempotency_key": "seed-20261215-cr-01041",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 70000000,
+    "status": "approved",
+    "updated_at": "2026-08-23T00:45:32Z"
+  },
+  {
+    "account_id": "C-1215",
+    "id": "R-1042",
+    "idempotency_key": "seed-20261215-cr-01042",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 110000000,
+    "status": "approved",
+    "updated_at": "2026-08-31T23:00:04Z"
+  },
+  {
+    "account_id": "C-1104",
+    "id": "R-1043",
+    "idempotency_key": "seed-20261215-cr-01043",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 160000000,
+    "status": "submitted",
+    "updated_at": "2026-08-31T23:00:07Z"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-1044",
+    "idempotency_key": "seed-20261215-cr-01044",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1980000000,
+    "status": "submitted",
+    "updated_at": "2026-09-07T21:15:09Z"
+  },
+  {
+    "account_id": "C-1166",
+    "id": "R-1045",
+    "idempotency_key": "seed-20261215-cr-01045",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 310000000,
+    "status": "submitted",
+    "updated_at": "2026-08-29T18:41:16Z"
+  },
+  {
+    "account_id": "C-1058",
+    "id": "R-1046",
+    "idempotency_key": "seed-20261215-cr-01046",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 390000000,
+    "status": "approved",
+    "updated_at": "2026-09-12T17:30:59Z"
+  },
+  {
+    "account_id": "C-1211",
+    "id": "R-1047",
+    "idempotency_key": "seed-20261215-cr-01047",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 170000000,
+    "status": "rejected",
+    "updated_at": "2026-09-01T15:40:27Z"
+  },
+  {
+    "account_id": "C-1093",
+    "id": "R-1048",
+    "idempotency_key": "seed-20261215-cr-01048",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1170000000,
+    "status": "submitted",
+    "updated_at": "2026-09-07T10:44:14Z"
+  },
+  {
+    "account_id": "C-1182",
+    "id": "R-1049",
+    "idempotency_key": "seed-20261215-cr-01049",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1090000000,
+    "status": "rejected",
+    "updated_at": "2026-09-24T02:52:26Z"
+  },
+  {
+    "account_id": "C-1008",
+    "id": "R-1050",
+    "idempotency_key": "seed-20261215-cr-01050",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 330000000,
+    "status": "rejected",
+    "updated_at": "2026-09-12T14:44:02Z"
+  },
+  {
+    "account_id": "C-1130",
+    "id": "R-1051",
+    "idempotency_key": "seed-20261215-cr-01051",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 490000000,
+    "status": "approved",
+    "updated_at": "2026-08-06T22:56:15Z"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-1052",
+    "idempotency_key": "seed-20261215-cr-01052",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 2580000000,
+    "status": "rejected",
+    "updated_at": "2026-08-19T09:53:40Z"
+  },
+  {
+    "account_id": "C-1015",
+    "id": "R-1053",
+    "idempotency_key": "seed-20261215-cr-01053",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 390000000,
+    "status": "submitted",
+    "updated_at": "2026-09-09T06:29:29Z"
+  },
+  {
+    "account_id": "C-1107",
+    "id": "R-1054",
+    "idempotency_key": "seed-20261215-cr-01054",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 120000000,
+    "status": "rejected",
+    "updated_at": "2026-08-26T03:54:55Z"
+  },
+  {
+    "account_id": "C-1007",
+    "id": "R-1055",
+    "idempotency_key": "seed-20261215-cr-01055",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 160000000,
+    "status": "submitted",
+    "updated_at": "2026-08-15T17:59:57Z"
+  },
+  {
+    "account_id": "C-1056",
+    "id": "R-1056",
+    "idempotency_key": "seed-20261215-cr-01056",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 740000000,
+    "status": "rejected",
+    "updated_at": "2026-09-22T21:23:37Z"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-1057",
+    "idempotency_key": "seed-20261215-cr-01057",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 240000000,
+    "status": "submitted",
+    "updated_at": "2026-09-08T00:45:26Z"
+  },
+  {
+    "account_id": "C-1002",
+    "id": "R-1058",
+    "idempotency_key": "seed-20261215-cr-01058",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1990000000,
+    "status": "rejected",
+    "updated_at": "2026-09-14T01:52:50Z"
+  },
+  {
+    "account_id": "C-1081",
+    "id": "R-1059",
+    "idempotency_key": "seed-20261215-cr-01059",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 960000000,
+    "status": "submitted",
+    "updated_at": "2026-08-24T18:53:36Z"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-1060",
+    "idempotency_key": "seed-20261215-cr-01060",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 290000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T15:17:42Z"
+  },
+  {
+    "account_id": "C-1063",
+    "id": "R-1061",
+    "idempotency_key": "seed-20261215-cr-01061",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 220000000,
+    "status": "submitted",
+    "updated_at": "2026-08-18T14:22:54Z"
+  },
+  {
+    "account_id": "C-1144",
+    "id": "R-1062",
+    "idempotency_key": "seed-20261215-cr-01062",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 360000000,
+    "status": "approved",
+    "updated_at": "2026-08-14T05:05:43Z"
+  },
+  {
+    "account_id": "C-1205",
+    "id": "R-1063",
+    "idempotency_key": "seed-20261215-cr-01063",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 190000000,
+    "status": "submitted",
+    "updated_at": "2026-08-16T15:19:44Z"
+  },
+  {
+    "account_id": "C-1195",
+    "id": "R-1064",
+    "idempotency_key": "seed-20261215-cr-01064",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 200000000,
+    "status": "approved",
+    "updated_at": "2026-08-15T04:33:00Z"
+  },
+  {
+    "account_id": "C-1201",
+    "id": "R-1065",
+    "idempotency_key": "seed-20261215-cr-01065",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 390000000,
+    "status": "submitted",
+    "updated_at": "2026-09-04T22:35:38Z"
+  },
+  {
+    "account_id": "C-1146",
+    "id": "R-1066",
+    "idempotency_key": "seed-20261215-cr-01066",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 30000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T15:56:31Z"
+  },
+  {
+    "account_id": "C-1183",
+    "id": "R-1067",
+    "idempotency_key": "seed-20261215-cr-01067",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 70000000,
+    "status": "rejected",
+    "updated_at": "2026-09-19T00:09:49Z"
+  },
+  {
+    "account_id": "C-1213",
+    "id": "R-1068",
+    "idempotency_key": "seed-20261215-cr-01068",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 200000000,
+    "status": "submitted",
+    "updated_at": "2026-09-24T04:36:21Z"
+  },
+  {
+    "account_id": "C-1025",
+    "id": "R-1069",
+    "idempotency_key": "seed-20261215-cr-01069",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 70000000,
+    "status": "rejected",
+    "updated_at": "2026-09-24T21:09:52Z"
+  },
+  {
+    "account_id": "C-1040",
+    "id": "R-1070",
+    "idempotency_key": "seed-20261215-cr-01070",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1760000000,
+    "status": "submitted",
+    "updated_at": "2026-08-23T21:03:40Z"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-1071",
+    "idempotency_key": "seed-20261215-cr-01071",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 400000000,
+    "status": "approved",
+    "updated_at": "2026-08-28T23:45:04Z"
+  },
+  {
+    "account_id": "C-1020",
+    "id": "R-1072",
+    "idempotency_key": "seed-20261215-cr-01072",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 280000000,
+    "status": "approved",
+    "updated_at": "2026-09-21T07:21:26Z"
+  },
+  {
+    "account_id": "C-1094",
+    "id": "R-1073",
+    "idempotency_key": "seed-20261215-cr-01073",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 280000000,
+    "status": "approved",
+    "updated_at": "2026-09-28T00:49:33Z"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-1074",
+    "idempotency_key": "seed-20261215-cr-01074",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 230000000,
+    "status": "submitted",
+    "updated_at": "2026-09-20T22:34:44Z"
+  },
+  {
+    "account_id": "C-1152",
+    "id": "R-1075",
+    "idempotency_key": "seed-20261215-cr-01075",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 20000000,
+    "status": "submitted",
+    "updated_at": "2026-08-14T12:52:32Z"
+  },
+  {
+    "account_id": "C-1202",
+    "id": "R-1076",
+    "idempotency_key": "seed-20261215-cr-01076",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-09-07T12:05:56Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1077",
+    "idempotency_key": "seed-20261215-cr-01077",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 860000000,
+    "status": "approved",
+    "updated_at": "2026-08-21T11:45:53Z"
+  },
+  {
+    "account_id": "C-1006",
+    "id": "R-1078",
+    "idempotency_key": "seed-20261215-cr-01078",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 410000000,
+    "status": "submitted",
+    "updated_at": "2026-09-11T21:21:25Z"
+  },
+  {
+    "account_id": "C-1202",
+    "id": "R-1079",
+    "idempotency_key": "seed-20261215-cr-01079",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T17:20:23Z"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-1080",
+    "idempotency_key": "seed-20261215-cr-01080",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1500000000,
+    "status": "submitted",
+    "updated_at": "2026-08-03T19:52:34Z"
+  },
+  {
+    "account_id": "C-1128",
+    "id": "R-1081",
+    "idempotency_key": "seed-20261215-cr-01081",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1390000000,
+    "status": "submitted",
+    "updated_at": "2026-09-04T11:55:18Z"
+  },
+  {
+    "account_id": "C-1002",
+    "id": "R-1082",
+    "idempotency_key": "seed-20261215-cr-01082",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 180000000,
+    "status": "rejected",
+    "updated_at": "2026-09-14T20:18:53Z"
+  },
+  {
+    "account_id": "C-1155",
+    "id": "R-1083",
+    "idempotency_key": "seed-20261215-cr-01083",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 210000000,
+    "status": "submitted",
+    "updated_at": "2026-09-19T12:08:49Z"
+  },
+  {
+    "account_id": "C-1166",
+    "id": "R-1084",
+    "idempotency_key": "seed-20261215-cr-01084",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1990000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T03:47:09Z"
+  },
+  {
+    "account_id": "C-1129",
+    "id": "R-1085",
+    "idempotency_key": "seed-20261215-cr-01085",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1610000000,
+    "status": "approved",
+    "updated_at": "2026-09-23T05:10:56Z"
+  },
+  {
+    "account_id": "C-1067",
+    "id": "R-1086",
+    "idempotency_key": "seed-20261215-cr-01086",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 880000000,
+    "status": "submitted",
+    "updated_at": "2026-09-13T16:28:49Z"
+  },
+  {
+    "account_id": "C-1074",
+    "id": "R-1087",
+    "idempotency_key": "seed-20261215-cr-01087",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 30000000,
+    "status": "rejected",
+    "updated_at": "2026-08-19T22:20:21Z"
+  },
+  {
+    "account_id": "C-1141",
+    "id": "R-1088",
+    "idempotency_key": "seed-20261215-cr-01088",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 1760000000,
+    "status": "approved",
+    "updated_at": "2026-08-03T15:50:40Z"
+  },
+  {
+    "account_id": "C-1123",
+    "id": "R-1089",
+    "idempotency_key": "seed-20261215-cr-01089",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1210000000,
+    "status": "approved",
+    "updated_at": "2026-08-09T13:50:13Z"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-1090",
+    "idempotency_key": "seed-20261215-cr-01090",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 100000000,
+    "status": "rejected",
+    "updated_at": "2026-08-09T13:27:55Z"
+  },
+  {
+    "account_id": "C-1184",
+    "id": "R-1091",
+    "idempotency_key": "seed-20261215-cr-01091",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 190000000,
+    "status": "submitted",
+    "updated_at": "2026-08-13T16:28:57Z"
+  },
+  {
+    "account_id": "C-1003",
+    "id": "R-1092",
+    "idempotency_key": "seed-20261215-cr-01092",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 80000000,
+    "status": "approved",
+    "updated_at": "2026-09-29T15:17:01Z"
+  },
+  {
+    "account_id": "C-1126",
+    "id": "R-1093",
+    "idempotency_key": "seed-20261215-cr-01093",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 150000000,
+    "status": "submitted",
+    "updated_at": "2026-09-11T23:19:58Z"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-1094",
+    "idempotency_key": "seed-20261215-cr-01094",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 340000000,
+    "status": "submitted",
+    "updated_at": "2026-09-29T17:47:07Z"
+  },
+  {
+    "account_id": "C-1164",
+    "id": "R-1095",
+    "idempotency_key": "seed-20261215-cr-01095",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-09-16T23:13:11Z"
+  },
+  {
+    "account_id": "C-1025",
+    "id": "R-1096",
+    "idempotency_key": "seed-20261215-cr-01096",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 130000000,
+    "status": "approved",
+    "updated_at": "2026-08-21T23:38:30Z"
+  },
+  {
+    "account_id": "C-1203",
+    "id": "R-1097",
+    "idempotency_key": "seed-20261215-cr-01097",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1730000000,
+    "status": "rejected",
+    "updated_at": "2026-09-22T22:19:31Z"
+  },
+  {
+    "account_id": "C-1165",
+    "id": "R-1098",
+    "idempotency_key": "seed-20261215-cr-01098",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 380000000,
+    "status": "approved",
+    "updated_at": "2026-08-23T17:38:39Z"
+  },
+  {
+    "account_id": "C-1042",
+    "id": "R-1099",
+    "idempotency_key": "seed-20261215-cr-01099",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1390000000,
+    "status": "submitted",
+    "updated_at": "2026-09-18T07:11:29Z"
+  },
+  {
+    "account_id": "C-1205",
+    "id": "R-1100",
+    "idempotency_key": "seed-20261215-cr-01100",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 2960000000,
+    "status": "approved",
+    "updated_at": "2026-08-18T14:32:55Z"
+  },
+  {
+    "account_id": "C-1060",
+    "id": "R-1101",
+    "idempotency_key": "seed-20261215-cr-01101",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 950000000,
+    "status": "approved",
+    "updated_at": "2026-08-24T03:39:26Z"
+  },
+  {
+    "account_id": "C-1218",
+    "id": "R-1102",
+    "idempotency_key": "seed-20261215-cr-01102",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 310000000,
+    "status": "submitted",
+    "updated_at": "2026-09-04T06:37:24Z"
+  },
+  {
+    "account_id": "C-1047",
+    "id": "R-1103",
+    "idempotency_key": "seed-20261215-cr-01103",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1540000000,
+    "status": "approved",
+    "updated_at": "2026-08-05T15:47:38Z"
+  },
+  {
+    "account_id": "C-1177",
+    "id": "R-1104",
+    "idempotency_key": "seed-20261215-cr-01104",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 470000000,
+    "status": "submitted",
+    "updated_at": "2026-08-30T15:17:30Z"
+  },
+  {
+    "account_id": "C-1220",
+    "id": "R-1105",
+    "idempotency_key": "seed-20261215-cr-01105",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 340000000,
+    "status": "submitted",
+    "updated_at": "2026-09-01T02:29:11Z"
+  },
+  {
+    "account_id": "C-1038",
+    "id": "R-1106",
+    "idempotency_key": "seed-20261215-cr-01106",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 1680000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T17:22:26Z"
+  },
+  {
+    "account_id": "C-1110",
+    "id": "R-1107",
+    "idempotency_key": "seed-20261215-cr-01107",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 200000000,
+    "status": "approved",
+    "updated_at": "2026-09-20T06:30:32Z"
+  },
+  {
+    "account_id": "C-1118",
+    "id": "R-1108",
+    "idempotency_key": "seed-20261215-cr-01108",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1250000000,
+    "status": "submitted",
+    "updated_at": "2026-09-14T09:32:19Z"
+  },
+  {
+    "account_id": "C-1016",
+    "id": "R-1109",
+    "idempotency_key": "seed-20261215-cr-01109",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 70000000,
+    "status": "approved",
+    "updated_at": "2026-09-13T16:07:15Z"
+  },
+  {
+    "account_id": "C-1047",
+    "id": "R-1110",
+    "idempotency_key": "seed-20261215-cr-01110",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 620000000,
+    "status": "rejected",
+    "updated_at": "2026-08-26T10:21:50Z"
+  },
+  {
+    "account_id": "C-1143",
+    "id": "R-1111",
+    "idempotency_key": "seed-20261215-cr-01111",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 150000000,
+    "status": "submitted",
+    "updated_at": "2026-09-24T19:00:41Z"
+  },
+  {
+    "account_id": "C-1003",
+    "id": "R-1112",
+    "idempotency_key": "seed-20261215-cr-01112",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 330000000,
+    "status": "submitted",
+    "updated_at": "2026-09-20T02:28:04Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1113",
+    "idempotency_key": "seed-20261215-cr-01113",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 160000000,
+    "status": "rejected",
+    "updated_at": "2026-09-26T11:25:44Z"
+  },
+  {
+    "account_id": "C-1087",
+    "id": "R-1114",
+    "idempotency_key": "seed-20261215-cr-01114",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 50000000,
+    "status": "approved",
+    "updated_at": "2026-08-19T09:28:58Z"
+  },
+  {
+    "account_id": "C-1161",
+    "id": "R-1115",
+    "idempotency_key": "seed-20261215-cr-01115",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1740000000,
+    "status": "rejected",
+    "updated_at": "2026-09-28T07:09:07Z"
+  },
+  {
+    "account_id": "C-1001",
+    "id": "R-1116",
+    "idempotency_key": "seed-20261215-cr-01116",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 240000000,
+    "status": "approved",
+    "updated_at": "2026-08-11T16:09:00Z"
+  },
+  {
+    "account_id": "C-1176",
+    "id": "R-1117",
+    "idempotency_key": "seed-20261215-cr-01117",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1690000000,
+    "status": "approved",
+    "updated_at": "2026-08-29T08:47:38Z"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-1118",
+    "idempotency_key": "seed-20261215-cr-01118",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-09-24T17:33:06Z"
+  },
+  {
+    "account_id": "C-1130",
+    "id": "R-1119",
+    "idempotency_key": "seed-20261215-cr-01119",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1870000000,
+    "status": "submitted",
+    "updated_at": "2026-09-21T20:25:33Z"
+  },
+  {
+    "account_id": "C-1037",
+    "id": "R-1120",
+    "idempotency_key": "seed-20261215-cr-01120",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 400000000,
+    "status": "submitted",
+    "updated_at": "2026-08-08T14:55:46Z"
+  },
+  {
+    "account_id": "C-1156",
+    "id": "R-1121",
+    "idempotency_key": "seed-20261215-cr-01121",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 170000000,
+    "status": "rejected",
+    "updated_at": "2026-08-31T06:34:40Z"
+  },
+  {
+    "account_id": "C-1107",
+    "id": "R-1122",
+    "idempotency_key": "seed-20261215-cr-01122",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 340000000,
+    "status": "rejected",
+    "updated_at": "2026-09-30T16:52:34Z"
+  },
+  {
+    "account_id": "C-1185",
+    "id": "R-1123",
+    "idempotency_key": "seed-20261215-cr-01123",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 140000000,
+    "status": "approved",
+    "updated_at": "2026-08-15T18:46:55Z"
+  },
+  {
+    "account_id": "C-1058",
+    "id": "R-1124",
+    "idempotency_key": "seed-20261215-cr-01124",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 160000000,
+    "status": "submitted",
+    "updated_at": "2026-09-04T22:34:46Z"
+  },
+  {
+    "account_id": "C-1068",
+    "id": "R-1125",
+    "idempotency_key": "seed-20261215-cr-01125",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 380000000,
+    "status": "approved",
+    "updated_at": "2026-09-05T12:12:29Z"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-1126",
+    "idempotency_key": "seed-20261215-cr-01126",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 2270000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T00:39:45Z"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-1127",
+    "idempotency_key": "seed-20261215-cr-01127",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 1060000000,
+    "status": "rejected",
+    "updated_at": "2026-08-14T15:29:44Z"
+  },
+  {
+    "account_id": "C-1097",
+    "id": "R-1128",
+    "idempotency_key": "seed-20261215-cr-01128",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 230000000,
+    "status": "submitted",
+    "updated_at": "2026-08-28T18:43:50Z"
+  },
+  {
+    "account_id": "C-1125",
+    "id": "R-1129",
+    "idempotency_key": "seed-20261215-cr-01129",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 2040000000,
+    "status": "approved",
+    "updated_at": "2026-09-22T05:00:57Z"
+  },
+  {
+    "account_id": "C-1149",
+    "id": "R-1130",
+    "idempotency_key": "seed-20261215-cr-01130",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 310000000,
+    "status": "submitted",
+    "updated_at": "2026-09-24T14:14:44Z"
+  },
+  {
+    "account_id": "C-1161",
+    "id": "R-1131",
+    "idempotency_key": "seed-20261215-cr-01131",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 870000000,
+    "status": "rejected",
+    "updated_at": "2026-08-28T00:59:50Z"
+  },
+  {
+    "account_id": "C-1193",
+    "id": "R-1132",
+    "idempotency_key": "seed-20261215-cr-01132",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1860000000,
+    "status": "approved",
+    "updated_at": "2026-09-30T13:52:14Z"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-1133",
+    "idempotency_key": "seed-20261215-cr-01133",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 270000000,
+    "status": "submitted",
+    "updated_at": "2026-08-10T14:18:17Z"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-1134",
+    "idempotency_key": "seed-20261215-cr-01134",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-08-21T18:43:41Z"
+  },
+  {
+    "account_id": "C-1140",
+    "id": "R-1135",
+    "idempotency_key": "seed-20261215-cr-01135",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 220000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T05:37:09Z"
+  },
+  {
+    "account_id": "C-1106",
+    "id": "R-1136",
+    "idempotency_key": "seed-20261215-cr-01136",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 170000000,
+    "status": "rejected",
+    "updated_at": "2026-09-04T09:02:05Z"
+  },
+  {
+    "account_id": "C-1152",
+    "id": "R-1137",
+    "idempotency_key": "seed-20261215-cr-01137",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 40000000,
+    "status": "submitted",
+    "updated_at": "2026-08-03T18:20:15Z"
+  },
+  {
+    "account_id": "C-1210",
+    "id": "R-1138",
+    "idempotency_key": "seed-20261215-cr-01138",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1620000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T08:04:49Z"
+  },
+  {
+    "account_id": "C-1191",
+    "id": "R-1139",
+    "idempotency_key": "seed-20261215-cr-01139",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1140000000,
+    "status": "rejected",
+    "updated_at": "2026-09-12T04:32:59Z"
+  },
+  {
+    "account_id": "C-1115",
+    "id": "R-1140",
+    "idempotency_key": "seed-20261215-cr-01140",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 870000000,
+    "status": "approved",
+    "updated_at": "2026-09-12T16:50:42Z"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-1141",
+    "idempotency_key": "seed-20261215-cr-01141",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 350000000,
+    "status": "rejected",
+    "updated_at": "2026-08-16T11:15:03Z"
+  },
+  {
+    "account_id": "C-1199",
+    "id": "R-1142",
+    "idempotency_key": "seed-20261215-cr-01142",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1940000000,
+    "status": "rejected",
+    "updated_at": "2026-08-10T07:10:03Z"
+  },
+  {
+    "account_id": "C-1079",
+    "id": "R-1143",
+    "idempotency_key": "seed-20261215-cr-01143",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 320000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T09:32:02Z"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-1144",
+    "idempotency_key": "seed-20261215-cr-01144",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1210000000,
+    "status": "approved",
+    "updated_at": "2026-09-07T22:42:26Z"
+  },
+  {
+    "account_id": "C-1105",
+    "id": "R-1145",
+    "idempotency_key": "seed-20261215-cr-01145",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 290000000,
+    "status": "submitted",
+    "updated_at": "2026-09-06T09:07:32Z"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-1146",
+    "idempotency_key": "seed-20261215-cr-01146",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 120000000,
+    "status": "approved",
+    "updated_at": "2026-09-20T14:47:58Z"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-1147",
+    "idempotency_key": "seed-20261215-cr-01147",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 2840000000,
+    "status": "submitted",
+    "updated_at": "2026-09-01T03:27:58Z"
+  },
+  {
+    "account_id": "C-1037",
+    "id": "R-1148",
+    "idempotency_key": "seed-20261215-cr-01148",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 200000000,
+    "status": "approved",
+    "updated_at": "2026-08-26T19:25:10Z"
+  },
+  {
+    "account_id": "C-1069",
+    "id": "R-1149",
+    "idempotency_key": "seed-20261215-cr-01149",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1230000000,
+    "status": "submitted",
+    "updated_at": "2026-09-20T10:39:50Z"
+  },
+  {
+    "account_id": "C-1189",
+    "id": "R-1150",
+    "idempotency_key": "seed-20261215-cr-01150",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 450000000,
+    "status": "submitted",
+    "updated_at": "2026-08-06T11:59:42Z"
+  },
+  {
+    "account_id": "C-1113",
+    "id": "R-1151",
+    "idempotency_key": "seed-20261215-cr-01151",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 220000000,
+    "status": "submitted",
+    "updated_at": "2026-09-27T06:25:47Z"
+  },
+  {
+    "account_id": "C-1158",
+    "id": "R-1152",
+    "idempotency_key": "seed-20261215-cr-01152",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1310000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T02:01:39Z"
+  },
+  {
+    "account_id": "C-1041",
+    "id": "R-1153",
+    "idempotency_key": "seed-20261215-cr-01153",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 250000000,
+    "status": "submitted",
+    "updated_at": "2026-08-15T00:07:30Z"
+  },
+  {
+    "account_id": "C-1170",
+    "id": "R-1154",
+    "idempotency_key": "seed-20261215-cr-01154",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 870000000,
+    "status": "rejected",
+    "updated_at": "2026-09-21T06:08:57Z"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-1155",
+    "idempotency_key": "seed-20261215-cr-01155",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1880000000,
+    "status": "submitted",
+    "updated_at": "2026-09-08T14:06:07Z"
+  },
+  {
+    "account_id": "C-1039",
+    "id": "R-1156",
+    "idempotency_key": "seed-20261215-cr-01156",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1850000000,
+    "status": "rejected",
+    "updated_at": "2026-09-13T23:07:02Z"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-1157",
+    "idempotency_key": "seed-20261215-cr-01157",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1310000000,
+    "status": "approved",
+    "updated_at": "2026-08-05T01:55:08Z"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-1158",
+    "idempotency_key": "seed-20261215-cr-01158",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 740000000,
+    "status": "approved",
+    "updated_at": "2026-08-06T00:14:37Z"
+  },
+  {
+    "account_id": "C-1175",
+    "id": "R-1159",
+    "idempotency_key": "seed-20261215-cr-01159",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 360000000,
+    "status": "submitted",
+    "updated_at": "2026-08-04T21:10:24Z"
+  },
+  {
+    "account_id": "C-1132",
+    "id": "R-1160",
+    "idempotency_key": "seed-20261215-cr-01160",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 50000000,
+    "status": "approved",
+    "updated_at": "2026-09-13T21:55:52Z"
+  },
+  {
+    "account_id": "C-1076",
+    "id": "R-1161",
+    "idempotency_key": "seed-20261215-cr-01161",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 40000000,
+    "status": "submitted",
+    "updated_at": "2026-09-02T22:46:44Z"
+  },
+  {
+    "account_id": "C-1180",
+    "id": "R-1162",
+    "idempotency_key": "seed-20261215-cr-01162",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 340000000,
+    "status": "approved",
+    "updated_at": "2026-09-29T05:31:26Z"
+  },
+  {
+    "account_id": "C-1050",
+    "id": "R-1163",
+    "idempotency_key": "seed-20261215-cr-01163",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 210000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T14:23:22Z"
+  },
+  {
+    "account_id": "C-1084",
+    "id": "R-1164",
+    "idempotency_key": "seed-20261215-cr-01164",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 540000000,
+    "status": "submitted",
+    "updated_at": "2026-08-05T23:27:21Z"
+  },
+  {
+    "account_id": "C-1087",
+    "id": "R-1165",
+    "idempotency_key": "seed-20261215-cr-01165",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 60000000,
+    "status": "submitted",
+    "updated_at": "2026-09-08T18:56:29Z"
+  },
+  {
+    "account_id": "C-1125",
+    "id": "R-1166",
+    "idempotency_key": "seed-20261215-cr-01166",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 880000000,
+    "status": "submitted",
+    "updated_at": "2026-09-29T05:44:25Z"
+  },
+  {
+    "account_id": "C-1141",
+    "id": "R-1167",
+    "idempotency_key": "seed-20261215-cr-01167",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 650000000,
+    "status": "rejected",
+    "updated_at": "2026-08-23T23:40:03Z"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-1168",
+    "idempotency_key": "seed-20261215-cr-01168",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 360000000,
+    "status": "approved",
+    "updated_at": "2026-08-08T01:18:53Z"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-1169",
+    "idempotency_key": "seed-20261215-cr-01169",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 2440000000,
+    "status": "approved",
+    "updated_at": "2026-09-04T09:33:38Z"
+  },
+  {
+    "account_id": "C-1024",
+    "id": "R-1170",
+    "idempotency_key": "seed-20261215-cr-01170",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1590000000,
+    "status": "rejected",
+    "updated_at": "2026-08-29T07:51:52Z"
+  },
+  {
+    "account_id": "C-1211",
+    "id": "R-1171",
+    "idempotency_key": "seed-20261215-cr-01171",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 80000000,
+    "status": "submitted",
+    "updated_at": "2026-08-04T03:23:11Z"
+  },
+  {
+    "account_id": "C-1214",
+    "id": "R-1172",
+    "idempotency_key": "seed-20261215-cr-01172",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 2990000000,
+    "status": "approved",
+    "updated_at": "2026-09-07T11:58:18Z"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-1173",
+    "idempotency_key": "seed-20261215-cr-01173",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 300000000,
+    "status": "approved",
+    "updated_at": "2026-08-14T01:41:59Z"
+  },
+  {
+    "account_id": "C-1072",
+    "id": "R-1174",
+    "idempotency_key": "seed-20261215-cr-01174",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1710000000,
+    "status": "submitted",
+    "updated_at": "2026-09-09T10:05:30Z"
+  },
+  {
+    "account_id": "C-1015",
+    "id": "R-1175",
+    "idempotency_key": "seed-20261215-cr-01175",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 190000000,
+    "status": "submitted",
+    "updated_at": "2026-09-08T08:58:58Z"
+  },
+  {
+    "account_id": "C-1041",
+    "id": "R-1176",
+    "idempotency_key": "seed-20261215-cr-01176",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1570000000,
+    "status": "submitted",
+    "updated_at": "2026-08-19T00:08:22Z"
+  },
+  {
+    "account_id": "C-1197",
+    "id": "R-1177",
+    "idempotency_key": "seed-20261215-cr-01177",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 310000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T23:24:07Z"
+  },
+  {
+    "account_id": "C-1191",
+    "id": "R-1178",
+    "idempotency_key": "seed-20261215-cr-01178",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1060000000,
+    "status": "rejected",
+    "updated_at": "2026-09-17T03:16:21Z"
+  },
+  {
+    "account_id": "C-1077",
+    "id": "R-1179",
+    "idempotency_key": "seed-20261215-cr-01179",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 110000000,
+    "status": "approved",
+    "updated_at": "2026-09-12T18:45:04Z"
+  },
+  {
+    "account_id": "C-1164",
+    "id": "R-1180",
+    "idempotency_key": "seed-20261215-cr-01180",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 220000000,
+    "status": "approved",
+    "updated_at": "2026-09-25T19:51:11Z"
+  },
+  {
+    "account_id": "C-1035",
+    "id": "R-1181",
+    "idempotency_key": "seed-20261215-cr-01181",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 340000000,
+    "status": "submitted",
+    "updated_at": "2026-08-08T01:40:59Z"
+  },
+  {
+    "account_id": "C-1057",
+    "id": "R-1182",
+    "idempotency_key": "seed-20261215-cr-01182",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 130000000,
+    "status": "rejected",
+    "updated_at": "2026-09-11T15:16:03Z"
+  },
+  {
+    "account_id": "C-1107",
+    "id": "R-1183",
+    "idempotency_key": "seed-20261215-cr-01183",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 320000000,
+    "status": "approved",
+    "updated_at": "2026-08-02T16:49:32Z"
+  },
+  {
+    "account_id": "C-1156",
+    "id": "R-1184",
+    "idempotency_key": "seed-20261215-cr-01184",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 20000000,
+    "status": "approved",
+    "updated_at": "2026-09-23T20:40:30Z"
+  },
+  {
+    "account_id": "C-1062",
+    "id": "R-1185",
+    "idempotency_key": "seed-20261215-cr-01185",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 730000000,
+    "status": "rejected",
+    "updated_at": "2026-08-13T12:57:48Z"
+  },
+  {
+    "account_id": "C-1196",
+    "id": "R-1186",
+    "idempotency_key": "seed-20261215-cr-01186",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 240000000,
+    "status": "approved",
+    "updated_at": "2026-09-17T16:31:14Z"
+  },
+  {
+    "account_id": "C-1101",
+    "id": "R-1187",
+    "idempotency_key": "seed-20261215-cr-01187",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 20000000,
+    "status": "rejected",
+    "updated_at": "2026-08-04T05:52:21Z"
+  },
+  {
+    "account_id": "C-1118",
+    "id": "R-1188",
+    "idempotency_key": "seed-20261215-cr-01188",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1680000000,
+    "status": "submitted",
+    "updated_at": "2026-08-28T19:11:12Z"
+  },
+  {
+    "account_id": "C-1203",
+    "id": "R-1189",
+    "idempotency_key": "seed-20261215-cr-01189",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1440000000,
+    "status": "rejected",
+    "updated_at": "2026-09-23T06:10:57Z"
+  },
+  {
+    "account_id": "C-1191",
+    "id": "R-1190",
+    "idempotency_key": "seed-20261215-cr-01190",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 480000000,
+    "status": "approved",
+    "updated_at": "2026-08-04T17:26:50Z"
+  },
+  {
+    "account_id": "C-1062",
+    "id": "R-1191",
+    "idempotency_key": "seed-20261215-cr-01191",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 910000000,
+    "status": "approved",
+    "updated_at": "2026-08-15T17:00:26Z"
+  },
+  {
+    "account_id": "C-1059",
+    "id": "R-1192",
+    "idempotency_key": "seed-20261215-cr-01192",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1310000000,
+    "status": "approved",
+    "updated_at": "2026-09-08T05:20:55Z"
+  },
+  {
+    "account_id": "C-1025",
+    "id": "R-1193",
+    "idempotency_key": "seed-20261215-cr-01193",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 380000000,
+    "status": "submitted",
+    "updated_at": "2026-09-11T23:27:41Z"
+  },
+  {
+    "account_id": "C-1114",
+    "id": "R-1194",
+    "idempotency_key": "seed-20261215-cr-01194",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 1600000000,
+    "status": "submitted",
+    "updated_at": "2026-09-27T07:03:11Z"
+  },
+  {
+    "account_id": "C-1136",
+    "id": "R-1195",
+    "idempotency_key": "seed-20261215-cr-01195",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 380000000,
+    "status": "approved",
+    "updated_at": "2026-09-01T09:34:21Z"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-1196",
+    "idempotency_key": "seed-20261215-cr-01196",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 190000000,
+    "status": "approved",
+    "updated_at": "2026-09-08T22:43:47Z"
+  },
+  {
+    "account_id": "C-1123",
+    "id": "R-1197",
+    "idempotency_key": "seed-20261215-cr-01197",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1890000000,
+    "status": "submitted",
+    "updated_at": "2026-08-13T16:25:50Z"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-1198",
+    "idempotency_key": "seed-20261215-cr-01198",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-08-28T18:01:25Z"
+  },
+  {
+    "account_id": "C-1034",
+    "id": "R-1199",
+    "idempotency_key": "seed-20261215-cr-01199",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 250000000,
+    "status": "submitted",
+    "updated_at": "2026-09-23T23:16:16Z"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-1200",
+    "idempotency_key": "seed-20261215-cr-01200",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1420000000,
+    "status": "submitted",
+    "updated_at": "2026-08-10T12:07:01Z"
+  },
+  {
+    "account_id": "C-1047",
+    "id": "R-1201",
+    "idempotency_key": "seed-20261215-cr-01201",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 1610000000,
+    "status": "approved",
+    "updated_at": "2026-09-04T15:31:11Z"
+  },
+  {
+    "account_id": "C-1125",
+    "id": "R-1202",
+    "idempotency_key": "seed-20261215-cr-01202",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 2050000000,
+    "status": "submitted",
+    "updated_at": "2026-08-20T17:27:57Z"
+  },
+  {
+    "account_id": "C-1099",
+    "id": "R-1203",
+    "idempotency_key": "seed-20261215-cr-01203",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 300000000,
+    "status": "submitted",
+    "updated_at": "2026-09-16T01:55:26Z"
+  },
+  {
+    "account_id": "C-1016",
+    "id": "R-1204",
+    "idempotency_key": "seed-20261215-cr-01204",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 220000000,
+    "status": "approved",
+    "updated_at": "2026-09-18T14:24:33Z"
+  },
+  {
+    "account_id": "C-1172",
+    "id": "R-1205",
+    "idempotency_key": "seed-20261215-cr-01205",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1810000000,
+    "status": "submitted",
+    "updated_at": "2026-09-16T07:29:49Z"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-1206",
+    "idempotency_key": "seed-20261215-cr-01206",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 360000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T09:19:11Z"
+  },
+  {
+    "account_id": "C-1195",
+    "id": "R-1207",
+    "idempotency_key": "seed-20261215-cr-01207",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 80000000,
+    "status": "submitted",
+    "updated_at": "2026-08-15T20:50:48Z"
+  },
+  {
+    "account_id": "C-1079",
+    "id": "R-1208",
+    "idempotency_key": "seed-20261215-cr-01208",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 90000000,
+    "status": "approved",
+    "updated_at": "2026-09-24T08:44:34Z"
+  },
+  {
+    "account_id": "C-1208",
+    "id": "R-1209",
+    "idempotency_key": "seed-20261215-cr-01209",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 570000000,
+    "status": "submitted",
+    "updated_at": "2026-09-03T18:27:13Z"
+  },
+  {
+    "account_id": "C-1139",
+    "id": "R-1210",
+    "idempotency_key": "seed-20261215-cr-01210",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 340000000,
+    "status": "approved",
+    "updated_at": "2026-09-22T04:55:41Z"
+  },
+  {
+    "account_id": "C-1211",
+    "id": "R-1211",
+    "idempotency_key": "seed-20261215-cr-01211",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 30000000,
+    "status": "submitted",
+    "updated_at": "2026-08-11T18:57:28Z"
+  },
+  {
+    "account_id": "C-1160",
+    "id": "R-1212",
+    "idempotency_key": "seed-20261215-cr-01212",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1290000000,
+    "status": "approved",
+    "updated_at": "2026-09-09T13:26:39Z"
+  },
+  {
+    "account_id": "C-1046",
+    "id": "R-1213",
+    "idempotency_key": "seed-20261215-cr-01213",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 200000000,
+    "status": "approved",
+    "updated_at": "2026-08-24T20:40:39Z"
+  },
+  {
+    "account_id": "C-1019",
+    "id": "R-1214",
+    "idempotency_key": "seed-20261215-cr-01214",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 2190000000,
+    "status": "approved",
+    "updated_at": "2026-08-17T19:17:53Z"
+  },
+  {
+    "account_id": "C-1165",
+    "id": "R-1215",
+    "idempotency_key": "seed-20261215-cr-01215",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 370000000,
+    "status": "approved",
+    "updated_at": "2026-09-04T18:54:56Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1216",
+    "idempotency_key": "seed-20261215-cr-01216",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 1000000000,
+    "status": "approved",
+    "updated_at": "2026-09-10T14:10:01Z"
+  },
+  {
+    "account_id": "C-1008",
+    "id": "R-1217",
+    "idempotency_key": "seed-20261215-cr-01217",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 330000000,
+    "status": "approved",
+    "updated_at": "2026-09-25T01:43:01Z"
+  },
+  {
+    "account_id": "C-1152",
+    "id": "R-1218",
+    "idempotency_key": "seed-20261215-cr-01218",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 120000000,
+    "status": "approved",
+    "updated_at": "2026-08-08T00:59:27Z"
+  },
+  {
+    "account_id": "C-1096",
+    "id": "R-1219",
+    "idempotency_key": "seed-20261215-cr-01219",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 230000000,
+    "status": "rejected",
+    "updated_at": "2026-09-09T13:42:40Z"
+  },
+  {
+    "account_id": "C-1190",
+    "id": "R-1220",
+    "idempotency_key": "seed-20261215-cr-01220",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1280000000,
+    "status": "approved",
+    "updated_at": "2026-09-24T19:36:16Z"
+  },
+  {
+    "account_id": "C-1115",
+    "id": "R-1221",
+    "idempotency_key": "seed-20261215-cr-01221",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 680000000,
+    "status": "rejected",
+    "updated_at": "2026-09-02T11:09:48Z"
+  },
+  {
+    "account_id": "C-1207",
+    "id": "R-1222",
+    "idempotency_key": "seed-20261215-cr-01222",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 120000000,
+    "status": "rejected",
+    "updated_at": "2026-08-05T00:47:20Z"
+  },
+  {
+    "account_id": "C-1212",
+    "id": "R-1223",
+    "idempotency_key": "seed-20261215-cr-01223",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 970000000,
+    "status": "submitted",
+    "updated_at": "2026-09-15T16:30:49Z"
+  },
+  {
+    "account_id": "C-1163",
+    "id": "R-1224",
+    "idempotency_key": "seed-20261215-cr-01224",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 420000000,
+    "status": "approved",
+    "updated_at": "2026-08-05T22:40:11Z"
+  },
+  {
+    "account_id": "C-1097",
+    "id": "R-1225",
+    "idempotency_key": "seed-20261215-cr-01225",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 120000000,
+    "status": "approved",
+    "updated_at": "2026-09-22T22:53:19Z"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-1226",
+    "idempotency_key": "seed-20261215-cr-01226",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 150000000,
+    "status": "submitted",
+    "updated_at": "2026-09-01T12:48:41Z"
+  },
+  {
+    "account_id": "C-1196",
+    "id": "R-1227",
+    "idempotency_key": "seed-20261215-cr-01227",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 180000000,
+    "status": "rejected",
+    "updated_at": "2026-09-20T05:33:21Z"
+  },
+  {
+    "account_id": "C-1186",
+    "id": "R-1228",
+    "idempotency_key": "seed-20261215-cr-01228",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 760000000,
+    "status": "rejected",
+    "updated_at": "2026-08-25T17:13:59Z"
+  },
+  {
+    "account_id": "C-1209",
+    "id": "R-1229",
+    "idempotency_key": "seed-20261215-cr-01229",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 400000000,
+    "status": "approved",
+    "updated_at": "2026-09-04T18:25:29Z"
+  },
+  {
+    "account_id": "C-1052",
+    "id": "R-1230",
+    "idempotency_key": "seed-20261215-cr-01230",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 80000000,
+    "status": "approved",
+    "updated_at": "2026-08-17T14:30:04Z"
+  },
+  {
+    "account_id": "C-1001",
+    "id": "R-1231",
+    "idempotency_key": "seed-20261215-cr-01231",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 130000000,
+    "status": "approved",
+    "updated_at": "2026-09-23T11:08:05Z"
+  },
+  {
+    "account_id": "C-1215",
+    "id": "R-1232",
+    "idempotency_key": "seed-20261215-cr-01232",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 170000000,
+    "status": "submitted",
+    "updated_at": "2026-09-15T21:49:02Z"
+  },
+  {
+    "account_id": "C-1008",
+    "id": "R-1233",
+    "idempotency_key": "seed-20261215-cr-01233",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 110000000,
+    "status": "rejected",
+    "updated_at": "2026-08-28T12:47:58Z"
+  },
+  {
+    "account_id": "C-1216",
+    "id": "R-1234",
+    "idempotency_key": "seed-20261215-cr-01234",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1090000000,
+    "status": "submitted",
+    "updated_at": "2026-09-29T10:51:56Z"
+  },
+  {
+    "account_id": "C-1168",
+    "id": "R-1235",
+    "idempotency_key": "seed-20261215-cr-01235",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 80000000,
+    "status": "rejected",
+    "updated_at": "2026-09-20T10:18:56Z"
+  },
+  {
+    "account_id": "C-1220",
+    "id": "R-1236",
+    "idempotency_key": "seed-20261215-cr-01236",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 140000000,
+    "status": "approved",
+    "updated_at": "2026-09-03T10:43:00Z"
+  },
+  {
+    "account_id": "C-1019",
+    "id": "R-1237",
+    "idempotency_key": "seed-20261215-cr-01237",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 910000000,
+    "status": "submitted",
+    "updated_at": "2026-09-08T16:37:06Z"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-1238",
+    "idempotency_key": "seed-20261215-cr-01238",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 30000000,
+    "status": "rejected",
+    "updated_at": "2026-08-19T00:10:39Z"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-1239",
+    "idempotency_key": "seed-20261215-cr-01239",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 60000000,
+    "status": "approved",
+    "updated_at": "2026-08-29T04:29:21Z"
+  },
+  {
+    "account_id": "C-1064",
+    "id": "R-1240",
+    "idempotency_key": "seed-20261215-cr-01240",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1800000000,
+    "status": "submitted",
+    "updated_at": "2026-09-02T00:00:33Z"
+  },
+  {
+    "account_id": "C-1201",
+    "id": "R-1241",
+    "idempotency_key": "seed-20261215-cr-01241",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 300000000,
+    "status": "approved",
+    "updated_at": "2026-08-02T16:10:08Z"
+  },
+  {
+    "account_id": "C-1040",
+    "id": "R-1242",
+    "idempotency_key": "seed-20261215-cr-01242",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1540000000,
+    "status": "approved",
+    "updated_at": "2026-09-22T15:29:37Z"
+  },
+  {
+    "account_id": "C-1080",
+    "id": "R-1243",
+    "idempotency_key": "seed-20261215-cr-01243",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 90000000,
+    "status": "approved",
+    "updated_at": "2026-09-02T22:35:40Z"
+  },
+  {
+    "account_id": "C-1027",
+    "id": "R-1244",
+    "idempotency_key": "seed-20261215-cr-01244",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 410000000,
+    "status": "approved",
+    "updated_at": "2026-09-28T21:53:04Z"
+  },
+  {
+    "account_id": "C-1111",
+    "id": "R-1245",
+    "idempotency_key": "seed-20261215-cr-01245",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 90000000,
+    "status": "rejected",
+    "updated_at": "2026-09-11T10:38:22Z"
+  },
+  {
+    "account_id": "C-1151",
+    "id": "R-1246",
+    "idempotency_key": "seed-20261215-cr-01246",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 350000000,
+    "status": "rejected",
+    "updated_at": "2026-08-24T01:07:24Z"
+  },
+  {
+    "account_id": "C-1137",
+    "id": "R-1247",
+    "idempotency_key": "seed-20261215-cr-01247",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 140000000,
+    "status": "approved",
+    "updated_at": "2026-09-20T22:03:08Z"
+  },
+  {
+    "account_id": "C-1136",
+    "id": "R-1248",
+    "idempotency_key": "seed-20261215-cr-01248",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 80000000,
+    "status": "rejected",
+    "updated_at": "2026-09-12T17:05:05Z"
+  },
+  {
+    "account_id": "C-1089",
+    "id": "R-1249",
+    "idempotency_key": "seed-20261215-cr-01249",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 1200000000,
+    "status": "rejected",
+    "updated_at": "2026-09-07T04:06:19Z"
+  },
+  {
+    "account_id": "C-1154",
+    "id": "R-1250",
+    "idempotency_key": "seed-20261215-cr-01250",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1870000000,
+    "status": "approved",
+    "updated_at": "2026-09-16T01:50:08Z"
+  },
+  {
+    "account_id": "C-1080",
+    "id": "R-1251",
+    "idempotency_key": "seed-20261215-cr-01251",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 300000000,
+    "status": "approved",
+    "updated_at": "2026-09-23T12:00:04Z"
+  },
+  {
+    "account_id": "C-1161",
+    "id": "R-1252",
+    "idempotency_key": "seed-20261215-cr-01252",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 870000000,
+    "status": "submitted",
+    "updated_at": "2026-09-11T01:26:01Z"
+  },
+  {
+    "account_id": "C-1166",
+    "id": "R-1253",
+    "idempotency_key": "seed-20261215-cr-01253",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 370000000,
+    "status": "approved",
+    "updated_at": "2026-08-24T20:05:38Z"
+  },
+  {
+    "account_id": "C-1196",
+    "id": "R-1254",
+    "idempotency_key": "seed-20261215-cr-01254",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 130000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T16:15:46Z"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-1255",
+    "idempotency_key": "seed-20261215-cr-01255",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 270000000,
+    "status": "approved",
+    "updated_at": "2026-09-19T00:51:33Z"
+  },
+  {
+    "account_id": "C-1145",
+    "id": "R-1256",
+    "idempotency_key": "seed-20261215-cr-01256",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 320000000,
+    "status": "submitted",
+    "updated_at": "2026-08-06T08:04:08Z"
+  },
+  {
+    "account_id": "C-1124",
+    "id": "R-1257",
+    "idempotency_key": "seed-20261215-cr-01257",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 160000000,
+    "status": "approved",
+    "updated_at": "2026-09-15T09:58:56Z"
+  },
+  {
+    "account_id": "C-1004",
+    "id": "R-1258",
+    "idempotency_key": "seed-20261215-cr-01258",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1900000000,
+    "status": "submitted",
+    "updated_at": "2026-09-19T10:56:22Z"
+  },
+  {
+    "account_id": "C-1110",
+    "id": "R-1259",
+    "idempotency_key": "seed-20261215-cr-01259",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 20000000,
+    "status": "rejected",
+    "updated_at": "2026-08-14T16:38:45Z"
+  },
+  {
+    "account_id": "C-1166",
+    "id": "R-1260",
+    "idempotency_key": "seed-20261215-cr-01260",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 310000000,
+    "status": "approved",
+    "updated_at": "2026-09-29T04:47:40Z"
+  },
+  {
+    "account_id": "C-1046",
+    "id": "R-1261",
+    "idempotency_key": "seed-20261215-cr-01261",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 120000000,
+    "status": "submitted",
+    "updated_at": "2026-09-19T01:38:15Z"
+  },
+  {
+    "account_id": "C-1179",
+    "id": "R-1262",
+    "idempotency_key": "seed-20261215-cr-01262",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 2640000000,
+    "status": "submitted",
+    "updated_at": "2026-09-15T16:52:29Z"
+  },
+  {
+    "account_id": "C-1017",
+    "id": "R-1263",
+    "idempotency_key": "seed-20261215-cr-01263",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1660000000,
+    "status": "submitted",
+    "updated_at": "2026-09-15T23:03:13Z"
+  },
+  {
+    "account_id": "C-1064",
+    "id": "R-1264",
+    "idempotency_key": "seed-20261215-cr-01264",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 980000000,
+    "status": "approved",
+    "updated_at": "2026-08-18T16:57:07Z"
+  },
+  {
+    "account_id": "C-1150",
+    "id": "R-1265",
+    "idempotency_key": "seed-20261215-cr-01265",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 90000000,
+    "status": "approved",
+    "updated_at": "2026-08-16T14:28:13Z"
+  },
+  {
+    "account_id": "C-1138",
+    "id": "R-1266",
+    "idempotency_key": "seed-20261215-cr-01266",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 2870000000,
+    "status": "submitted",
+    "updated_at": "2026-08-10T16:31:20Z"
+  },
+  {
+    "account_id": "C-1167",
+    "id": "R-1267",
+    "idempotency_key": "seed-20261215-cr-01267",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 60000000,
+    "status": "submitted",
+    "updated_at": "2026-08-30T14:04:20Z"
+  },
+  {
+    "account_id": "C-1209",
+    "id": "R-1268",
+    "idempotency_key": "seed-20261215-cr-01268",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 210000000,
+    "status": "submitted",
+    "updated_at": "2026-08-25T10:52:07Z"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-1269",
+    "idempotency_key": "seed-20261215-cr-01269",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 1030000000,
+    "status": "rejected",
+    "updated_at": "2026-08-26T06:11:32Z"
+  },
+  {
+    "account_id": "C-1126",
+    "id": "R-1270",
+    "idempotency_key": "seed-20261215-cr-01270",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 100000000,
+    "status": "approved",
+    "updated_at": "2026-09-02T19:36:07Z"
+  },
+  {
+    "account_id": "C-1049",
+    "id": "R-1271",
+    "idempotency_key": "seed-20261215-cr-01271",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 300000000,
+    "status": "submitted",
+    "updated_at": "2026-08-03T20:18:52Z"
+  },
+  {
+    "account_id": "C-1192",
+    "id": "R-1272",
+    "idempotency_key": "seed-20261215-cr-01272",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1230000000,
+    "status": "rejected",
+    "updated_at": "2026-09-28T01:15:24Z"
+  },
+  {
+    "account_id": "C-1158",
+    "id": "R-1273",
+    "idempotency_key": "seed-20261215-cr-01273",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 2430000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T16:33:38Z"
+  },
+  {
+    "account_id": "C-1009",
+    "id": "R-1274",
+    "idempotency_key": "seed-20261215-cr-01274",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1260000000,
+    "status": "approved",
+    "updated_at": "2026-08-06T22:28:45Z"
+  },
+  {
+    "account_id": "C-1059",
+    "id": "R-1275",
+    "idempotency_key": "seed-20261215-cr-01275",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1890000000,
+    "status": "approved",
+    "updated_at": "2026-08-29T15:22:04Z"
+  },
+  {
+    "account_id": "C-1014",
+    "id": "R-1276",
+    "idempotency_key": "seed-20261215-cr-01276",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 910000000,
+    "status": "approved",
+    "updated_at": "2026-08-08T16:18:38Z"
+  },
+  {
+    "account_id": "C-1048",
+    "id": "R-1277",
+    "idempotency_key": "seed-20261215-cr-01277",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 1780000000,
+    "status": "approved",
+    "updated_at": "2026-08-14T11:37:36Z"
+  },
+  {
+    "account_id": "C-1135",
+    "id": "R-1278",
+    "idempotency_key": "seed-20261215-cr-01278",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 590000000,
+    "status": "rejected",
+    "updated_at": "2026-09-06T08:26:37Z"
+  },
+  {
+    "account_id": "C-1219",
+    "id": "R-1279",
+    "idempotency_key": "seed-20261215-cr-01279",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 370000000,
+    "status": "approved",
+    "updated_at": "2026-08-15T18:52:42Z"
+  },
+  {
+    "account_id": "C-1164",
+    "id": "R-1280",
+    "idempotency_key": "seed-20261215-cr-01280",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 280000000,
+    "status": "approved",
+    "updated_at": "2026-08-03T04:12:04Z"
+  },
+  {
+    "account_id": "C-1177",
+    "id": "R-1281",
+    "idempotency_key": "seed-20261215-cr-01281",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 2970000000,
+    "status": "submitted",
+    "updated_at": "2026-09-02T22:02:36Z"
+  },
+  {
+    "account_id": "C-1120",
+    "id": "R-1282",
+    "idempotency_key": "seed-20261215-cr-01282",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 360000000,
+    "status": "approved",
+    "updated_at": "2026-09-18T23:07:35Z"
+  },
+  {
+    "account_id": "C-1012",
+    "id": "R-1283",
+    "idempotency_key": "seed-20261215-cr-01283",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 270000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T06:23:53Z"
+  },
+  {
+    "account_id": "C-1070",
+    "id": "R-1284",
+    "idempotency_key": "seed-20261215-cr-01284",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 380000000,
+    "status": "rejected",
+    "updated_at": "2026-09-28T15:32:07Z"
+  },
+  {
+    "account_id": "C-1004",
+    "id": "R-1285",
+    "idempotency_key": "seed-20261215-cr-01285",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 2700000000,
+    "status": "submitted",
+    "updated_at": "2026-08-26T20:44:26Z"
+  },
+  {
+    "account_id": "C-1071",
+    "id": "R-1286",
+    "idempotency_key": "seed-20261215-cr-01286",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 320000000,
+    "status": "approved",
+    "updated_at": "2026-09-10T17:50:54Z"
+  },
+  {
+    "account_id": "C-1214",
+    "id": "R-1287",
+    "idempotency_key": "seed-20261215-cr-01287",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 2220000000,
+    "status": "submitted",
+    "updated_at": "2026-09-06T10:27:40Z"
+  },
+  {
+    "account_id": "C-1172",
+    "id": "R-1288",
+    "idempotency_key": "seed-20261215-cr-01288",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 270000000,
+    "status": "submitted",
+    "updated_at": "2026-09-29T21:51:42Z"
+  },
+  {
+    "account_id": "C-1193",
+    "id": "R-1289",
+    "idempotency_key": "seed-20261215-cr-01289",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 1450000000,
+    "status": "submitted",
+    "updated_at": "2026-08-24T13:49:20Z"
+  },
+  {
+    "account_id": "C-1007",
+    "id": "R-1290",
+    "idempotency_key": "seed-20261215-cr-01290",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 230000000,
+    "status": "approved",
+    "updated_at": "2026-08-09T20:18:59Z"
+  },
+  {
+    "account_id": "C-1142",
+    "id": "R-1291",
+    "idempotency_key": "seed-20261215-cr-01291",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 170000000,
+    "status": "approved",
+    "updated_at": "2026-08-10T13:17:02Z"
+  },
+  {
+    "account_id": "C-1144",
+    "id": "R-1292",
+    "idempotency_key": "seed-20261215-cr-01292",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 2210000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T10:30:49Z"
+  },
+  {
+    "account_id": "C-1200",
+    "id": "R-1293",
+    "idempotency_key": "seed-20261215-cr-01293",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 250000000,
+    "status": "rejected",
+    "updated_at": "2026-08-20T02:49:27Z"
+  },
+  {
+    "account_id": "C-1087",
+    "id": "R-1294",
+    "idempotency_key": "seed-20261215-cr-01294",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 230000000,
+    "status": "submitted",
+    "updated_at": "2026-08-11T17:17:59Z"
+  },
+  {
+    "account_id": "C-1093",
+    "id": "R-1295",
+    "idempotency_key": "seed-20261215-cr-01295",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 240000000,
+    "status": "approved",
+    "updated_at": "2026-08-08T20:44:18Z"
+  },
+  {
+    "account_id": "C-1112",
+    "id": "R-1296",
+    "idempotency_key": "seed-20261215-cr-01296",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 170000000,
+    "status": "submitted",
+    "updated_at": "2026-09-21T09:06:46Z"
+  },
+  {
+    "account_id": "C-1018",
+    "id": "R-1297",
+    "idempotency_key": "seed-20261215-cr-01297",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 360000000,
+    "status": "approved",
+    "updated_at": "2026-08-07T13:43:31Z"
+  },
+  {
+    "account_id": "C-1006",
+    "id": "R-1298",
+    "idempotency_key": "seed-20261215-cr-01298",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1450000000,
+    "status": "approved",
+    "updated_at": "2026-09-04T10:22:52Z"
+  },
+  {
+    "account_id": "C-1018",
+    "id": "R-1299",
+    "idempotency_key": "seed-20261215-cr-01299",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 400000000,
+    "status": "approved",
+    "updated_at": "2026-08-19T14:56:28Z"
+  },
+  {
+    "account_id": "C-1033",
+    "id": "R-1300",
+    "idempotency_key": "seed-20261215-cr-01300",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 330000000,
+    "status": "rejected",
+    "updated_at": "2026-09-26T06:51:08Z"
+  },
+  {
+    "account_id": "C-1110",
+    "id": "R-1301",
+    "idempotency_key": "seed-20261215-cr-01301",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 130000000,
+    "status": "approved",
+    "updated_at": "2026-09-18T12:50:12Z"
+  },
+  {
+    "account_id": "C-1181",
+    "id": "R-1302",
+    "idempotency_key": "seed-20261215-cr-01302",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 400000000,
+    "status": "rejected",
+    "updated_at": "2026-08-23T02:31:19Z"
+  },
+  {
+    "account_id": "C-1185",
+    "id": "R-1303",
+    "idempotency_key": "seed-20261215-cr-01303",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 370000000,
+    "status": "approved",
+    "updated_at": "2026-08-27T02:45:35Z"
+  },
+  {
+    "account_id": "C-1130",
+    "id": "R-1304",
+    "idempotency_key": "seed-20261215-cr-01304",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 1330000000,
+    "status": "submitted",
+    "updated_at": "2026-08-16T15:28:45Z"
+  },
+  {
+    "account_id": "C-1218",
+    "id": "R-1305",
+    "idempotency_key": "seed-20261215-cr-01305",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 320000000,
+    "status": "rejected",
+    "updated_at": "2026-09-24T17:44:45Z"
+  },
+  {
+    "account_id": "C-1196",
+    "id": "R-1306",
+    "idempotency_key": "seed-20261215-cr-01306",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 140000000,
+    "status": "submitted",
+    "updated_at": "2026-08-19T06:33:33Z"
+  },
+  {
+    "account_id": "C-1073",
+    "id": "R-1307",
+    "idempotency_key": "seed-20261215-cr-01307",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 360000000,
+    "status": "approved",
+    "updated_at": "2026-09-21T03:09:40Z"
+  },
+  {
+    "account_id": "C-1082",
+    "id": "R-1308",
+    "idempotency_key": "seed-20261215-cr-01308",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 380000000,
+    "status": "submitted",
+    "updated_at": "2026-08-10T11:37:11Z"
+  },
+  {
+    "account_id": "C-1132",
+    "id": "R-1309",
+    "idempotency_key": "seed-20261215-cr-01309",
+    "reason": "Nâng cấp hệ thống thiết bị hội nghị truyền hình và màn hình",
+    "requested_vnd": 1080000000,
+    "status": "submitted",
+    "updated_at": "2026-08-06T21:11:25Z"
+  },
+  {
+    "account_id": "C-1119",
+    "id": "R-1310",
+    "idempotency_key": "seed-20261215-cr-01310",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 140000000,
+    "status": "rejected",
+    "updated_at": "2026-09-25T21:15:27Z"
+  },
+  {
+    "account_id": "C-1173",
+    "id": "R-1311",
+    "idempotency_key": "seed-20261215-cr-01311",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 140000000,
+    "status": "approved",
+    "updated_at": "2026-08-10T02:48:09Z"
+  },
+  {
+    "account_id": "C-1011",
+    "id": "R-1312",
+    "idempotency_key": "seed-20261215-cr-01312",
+    "reason": "Tăng sản lượng đặt hàng mùa cao điểm cuối năm",
+    "requested_vnd": 1380000000,
+    "status": "approved",
+    "updated_at": "2026-09-22T19:15:20Z"
+  },
+  {
+    "account_id": "C-1023",
+    "id": "R-1313",
+    "idempotency_key": "seed-20261215-cr-01313",
+    "reason": "Đáp ứng đơn hàng dự án trang bị văn phòng cho khách hàng doanh nghiệp",
+    "requested_vnd": 220000000,
+    "status": "submitted",
+    "updated_at": "2026-09-09T14:09:28Z"
+  },
+  {
+    "account_id": "C-1053",
+    "id": "R-1314",
+    "idempotency_key": "seed-20261215-cr-01314",
+    "reason": "Mở rộng phân phối thiết bị văn phòng tại khu vực miền Trung và miền Nam",
+    "requested_vnd": 1830000000,
+    "status": "rejected",
+    "updated_at": "2026-09-23T11:51:00Z"
+  },
+  {
+    "account_id": "C-1032",
+    "id": "R-1315",
+    "idempotency_key": "seed-20261215-cr-01315",
+    "reason": "Ký hợp đồng cung cấp thiết bị văn phòng cho 3 chi nhánh mới",
+    "requested_vnd": 30000000,
+    "status": "submitted",
+    "updated_at": "2026-09-06T07:47:20Z"
+  },
+  {
+    "account_id": "C-1200",
+    "id": "R-1316",
+    "idempotency_key": "seed-20261215-cr-01316",
+    "reason": "Mở rộng quy mô mua sắm máy in và máy photocopy quý tới",
+    "requested_vnd": 110000000,
+    "status": "submitted",
+    "updated_at": "2026-09-16T06:42:48Z"
+  },
+  {
+    "account_id": "C-1209",
+    "id": "R-1317",
+    "idempotency_key": "seed-20261215-cr-01317",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 400000000,
+    "status": "rejected",
+    "updated_at": "2026-09-06T17:48:39Z"
+  },
+  {
+    "account_id": "C-1193",
+    "id": "R-1318",
+    "idempotency_key": "seed-20261215-cr-01318",
+    "reason": "Lịch sử thanh toán đúng hạn 12 tháng liên tiếp, đề nghị tăng hạn mức",
+    "requested_vnd": 570000000,
+    "status": "submitted",
+    "updated_at": "2026-08-23T10:10:44Z"
+  },
+  {
+    "account_id": "C-1129",
+    "id": "R-1319",
+    "idempotency_key": "seed-20261215-cr-01319",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 340000000,
+    "status": "rejected",
+    "updated_at": "2026-08-06T09:41:35Z"
+  },
+  {
+    "account_id": "C-1083",
+    "id": "R-1320",
+    "idempotency_key": "seed-20261215-cr-01320",
+    "reason": "Tăng nhu cầu nhập vật tư tiêu hao và giấy in định kỳ",
+    "requested_vnd": 20000000,
+    "status": "submitted",
+    "updated_at": "2026-08-02T06:14:34Z"
+  }
+]

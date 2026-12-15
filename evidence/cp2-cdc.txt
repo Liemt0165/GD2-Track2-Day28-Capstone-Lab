@@ -1,0 +1,31 @@
+# CP2 Evidence · Deterministic Data Generator & Debezium CDC
+Date: 2026-12-15T15:34:00+07:00
+Branch: feat/data-lakehouse
+
+## 1. Deterministic Data Generation (DATA_SEED=20261215)
+Counts:
+- accounts: 220 (>= 200)
+- orders: 2200 (>= 2000)
+- credit_requests: 320 (>= 300)
+- documents: 42 (>= 40, includes min_role=analyst/admin and DOC-VENDOR-07)
+
+SHA-256 checksums (verified identical across 2 independent runs):
+- accounts.json:        419507b96e981caf0af4fbe71083013bc6dd09b7f5485ddc14819e3c379db86e
+- orders.json:          2e0e7de1a74a82684750e5a9b89efe088ccb89419e43808ed6383c202c6ef9cf
+- credit_requests.json: d6dc0cee68ecd2071a77f165c6dcaaf066b34f3e539cf5c54dd680cc7187a39e
+- documents.json:       8695302ac8bc501ec9bac2a790da2ba208f43f3bad382d1f32f6ad4f4d44b989
+
+## 2. Postgres Initialization & Least-Privilege Verification
+- Databases created: capstone, airflow, litellm, langfuse, agent
+- Extension installed in capstone: vector 1.0.0
+- Publication: day28_publication (crm.accounts, erp.orders, erp.credit_requests)
+- Role agent_app: SELECT succeeded; UPDATE crm.accounts & DELETE erp.credit_requests denied.
+- Qdrant API-key protection: without key -> HTTP 401; with key -> HTTP 200.
+
+## 3. Debezium CDC Connector & Kafka Topics
+- Connector 'capstone-pg-cdc': state=RUNNING, task 0 state=RUNNING
+- Seeded capstone DB (idempotent): 220 accounts, 2200 orders, 320 credit_requests
+- Kafka topics verified:
+  - vin.crm.accounts
+  - vin.erp.orders
+  - vin.erp.credit_requests

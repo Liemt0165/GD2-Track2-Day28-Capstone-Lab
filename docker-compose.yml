@@ -62,7 +62,7 @@ services:
       retries: 12
 
   minio:
-    image: minio/minio:RELEASE.2025-02-18T16-25-55Z
+    image: pgsty/minio@sha256:b6bfe7239bfc83fb90d31612d9704d86039dd714f7904b3f1ad68f211e602372
     profiles: ["core", "data", "observability"]
     command: server /data --console-address ":9001"
     environment:
@@ -177,13 +177,21 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
-    command: webserver
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - >
+        airflow db migrate &&
+        (airflow users create --username "$${AIRFLOW_ADMIN_USER:-admin}" --firstname Admin --lastname Day28 --role Admin --email admin@vin-day28.local --password "$${AIRFLOW_ADMIN_PASSWORD:-admin}" || true) &&
+        exec airflow webserver
     environment:
       AIRFLOW__CORE__EXECUTOR: LocalExecutor
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:${AIRFLOW_DB_PASSWORD}@postgres:5432/airflow
       AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
       AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_WEBSERVER_SECRET_KEY}
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      AIRFLOW_ADMIN_USER: ${AIRFLOW_ADMIN_USER:-admin}
+      AIRFLOW_ADMIN_PASSWORD: ${AIRFLOW_ADMIN_PASSWORD}
       PIPELINE_TOKEN: ${PIPELINE_TOKEN}
     ports:
       - "127.0.0.1:28102:8080"
@@ -213,6 +221,7 @@ services:
       AIRFLOW__CORE__FERNET_KEY: ${AIRFLOW_FERNET_KEY}
       AIRFLOW__WEBSERVER__SECRET_KEY: ${AIRFLOW_WEBSERVER_SECRET_KEY}
       AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
       PIPELINE_TOKEN: ${PIPELINE_TOKEN}
     volumes:
       - ./infra/airflow/dags:/opt/airflow/dags:ro

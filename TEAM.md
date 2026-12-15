@@ -3,7 +3,7 @@
 | Họ tên | MSSV | GitHub | Vai chính | Vai phụ |
 |---|---|---|---|---|
 | Liêm _(Nhóm trưởng)_ | _(điền)_ | _(điền)_ | Platform, Observability, Tích hợp/Báo cáo | Hỗ trợ kiểm thử & rà soát bảo mật |
-| Hiệp | _(điền)_ | _(điền)_ | Data & Lakehouse | Hỗ trợ Platform (DB/Storage CP1) |
+| Hiệp | 2A202603382 | hiepchuvanpc | Data & Lakehouse | Hỗ trợ Platform (DB/Storage CP1) |
 | Nguyên | _(điền)_ | _(điền)_ | Gateway, MCP & A2A | Phân quyền lớp 2 & idempotency |
 | Trọng | _(điền)_ | _(điền)_ | Agent API & Sandbox | Gắn metrics/trace Langfuse trên `agent-api` |
 
