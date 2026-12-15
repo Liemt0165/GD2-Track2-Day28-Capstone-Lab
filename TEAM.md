@@ -2,12 +2,31 @@
 
 | Họ tên | MSSV | GitHub | Vai chính | Vai phụ |
 |---|---|---|---|---|
-| _(điền)_ | | | | |
+| Liêm _(Nhóm trưởng)_ | _(điền)_ | _(điền)_ | Platform, Observability, Tích hợp/Báo cáo | Hỗ trợ kiểm thử & rà soát bảo mật |
+| Hiệp | _(điền)_ | _(điền)_ | Data & Lakehouse | Hỗ trợ Platform (DB/Storage CP1) |
+| Nguyên | _(điền)_ | _(điền)_ | Gateway, MCP & A2A | Phân quyền lớp 2 & idempotency |
+| Trọng | _(điền)_ | _(điền)_ | Agent API & Sandbox | Gắn metrics/trace Langfuse trên `agent-api` |
 
-Vai gợi ý (nhóm 3 người gộp bớt, nhóm 6 người tách riêng):
-- **Platform**: compose, mạng, volume, healthcheck, `make up`, secret/env.
-- **Data**: Postgres, dữ liệu mẫu, Debezium, Kafka, Airflow, Delta, contract, lineage, Qdrant.
-- **Gateway/Tools**: LiteLLM, JWT/RBAC, 3 MCP server, A2A research agent.
-- **Agent**: Agent API, bộ nhớ, duyệt người, idempotency, prompt, sandbox-runner.
-- **Observability**: Prometheus, SLO, Grafana, Langfuse, bộ test chấp nhận.
-- **Tích hợp/Báo cáo** (nhóm lớn): `make up`/`make test`, báo cáo, demo.
+## Phạm vi chi tiết theo thành viên
+
+- **Liêm (Nhóm trưởng) — Platform, Observability & Tích hợp**:
+  - `docker-compose.yml` (`vin-day28`, profile, network, `mem_limit`, cổng `127.0.0.1:28101–28116`), `init-env`, `Makefile` (`make models`, `make up`, `make verify`, `make test`, `make stop`, `make status`).
+  - Prometheus (`slo.yaml`), Grafana (>= 12 panel), Langfuse (`langfuse-web`, `langfuse-worker`, `clickhouse`, `redis`).
+  - Bộ test chấp nhận (`make test` 10 case), điều phối CP7, tổng hợp `evidence/` & `submission/REPORT.md`.
+- **Hiệp — Data & Lakehouse**:
+  - Postgres (`pgvector/pgvector:pg16`, 5 DB, roles tối thiểu quyền, `wal_level=logical`, `day28_publication`), MinIO (3 bucket), Qdrant (`docs`).
+  - Bộ sinh dữ liệu xác định (>= 200 công ty, 2000 đơn, 300 yêu cầu) & >= 40 tài liệu chính sách (gồm `min_role=analyst` và `DOC-VENDOR-07`).
+  - Kafka, Debezium (`connect`, `register-cdc`), `pipeline` (Bronze → Silver → Contract YAML >= 15 check → Gold → Publish + OpenLineage + Quarantine + `docs_*`), 2 DAG Airflow.
+- **Nguyên — Gateway, MCP & A2A**:
+  - `vllm-embedding` (384 chiều, mạng nội bộ `models`), LiteLLM (alias `llm` & `embed`, virtual keys + budget, `/mcp`, `/metrics/`).
+  - Thư viện JWT dùng chung (HS256, `iss="vin-day28"`), 3 MCP server (`mcp-data`, `mcp-knowledge`, `mcp-actions` — RBAC lớp 2, lọc `min_role` trong Qdrant, idempotency).
+  - `research-agent` (A2A: `/.well-known/agent-card.json` & JSON-RPC `POST /`).
+- **Trọng — Agent API & Sandbox**:
+  - `agent-api` (`/health`, `/auth/login`, `/chat`, `/chat/resume`, `/threads/{id}`, `/tools/call`, `/sandbox/probe`, `/metrics`).
+  - LangChain `create_agent`, Postgres checkpointer (`<sub>:<thread_id>`), RBAC lớp 1, HITL (`interrupt()` + `Command(resume=...)`), System Prompt chống prompt injection, trace Langfuse `agent-chat`.
+  - `sandbox-runner` (Docker SDK, container tạm không mạng, read-only, `cap_drop=ALL`, user 65534, `runc` cứng hóa hoặc `runsc`).
+
+## Quy ước review chéo (Pull Request)
+
+- **Hiệp** (Data) ↔ **Liêm** (Platform/Obs/Test)
+- **Nguyên** (Gateway/MCP/A2A) ↔ **Trọng** (Agent/Sandbox)
