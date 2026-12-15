@@ -3,7 +3,7 @@
 | Họ tên | MSSV | GitHub | Vai chính | Vai phụ |
 |---|---|---|---|---|
 | Nguyễn Thanh Liêm _(Nhóm trưởng)_ | 2A202603358 | Liemt0165 | Platform, Observability, Tích hợp/Báo cáo | Hỗ trợ kiểm thử & rà soát bảo mật |
-| Hiệp | 2A202603382 | hiepchuvanpc | Data & Lakehouse | Hỗ trợ Platform (DB/Storage CP1) |
+| Chử Văn Hiệp | 2A202603382 | hiepchuvanpc | Data & Lakehouse | Hỗ trợ Platform (DB/Storage CP1) |
 | Khương Hoàng Nguyên | 2A202603987 | NguyenGL03 | Gateway, MCP & A2A | Phân quyền lớp 2 & idempotency |
 | Nguyễn Đức Trọng | 2A202603367 | trongnguyen104 | Agent API & Sandbox | Gắn metrics/trace Langfuse trên `agent-api` |
 

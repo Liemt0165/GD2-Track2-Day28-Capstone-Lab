@@ -1,6 +1,6 @@
 # Báo cáo nhóm · Capstone Day 28 (`vin-day28`)
 
-> Nhóm 4 người: **Nguyễn Thanh Liêm (Nhóm trưởng)** · **Hiệp** · **Khương Hoàng Nguyên** · **Nguyễn Đức Trọng**
+> Nhóm 4 người: **Nguyễn Thanh Liêm (Nhóm trưởng)** · **Chử Văn Hiệp** · **Khương Hoàng Nguyên** · **Nguyễn Đức Trọng**
 
 ---
 
@@ -126,6 +126,6 @@
 
 ## 11. Đóng góp từng thành viên (khớp `git log`)
 - **Nguyễn Thanh Liêm (`2A202603358`, `Liemt0165`)**: Dựng khung `docker-compose.yml`, `Makefile`, `scripts/` (`init_env.py`, `download_models.py`, `wait_healthy.py`, `cli.py`, `check_submission.py`), cụm Observability (Prometheus, `slo.yaml`, Grafana 14 panel, Langfuse), bộ kiểm thử `tests/verify.py` & `tests/acceptance_test.py`, vá lỗi tích hợp CP1–CP7, thu thập bằng chứng & viết báo cáo.
-- **Hiệp (`2A202603382`, `hiepchuvanpc`)**: Postgres (`01-init.sh` 5 DB, roles, publication), Debezium CDC, MinIO/Qdrant config, bộ sinh dữ liệu xác định & 42 tài liệu, `pipeline` (Bronze/Silver/Contract 27 checks/Gold/Publish/OpenLineage/`docs_*`), 2 DAG Airflow, `docs/DATA-DEFINITIONS.md`, bằng chứng CP2–CP3.
+- **Chử Văn Hiệp (`2A202603382`, `hiepchuvanpc`)**: Postgres (`01-init.sh` 5 DB, roles, publication), Debezium CDC, MinIO/Qdrant config, bộ sinh dữ liệu xác định & 42 tài liệu, `pipeline` (Bronze/Silver/Contract 27 checks/Gold/Publish/OpenLineage/`docs_*`), 2 DAG Airflow, `docs/DATA-DEFINITIONS.md`, bằng chứng CP2–CP3.
 - **Khương Hoàng Nguyên (`2A202603987`, `NguyenGL03`)**: Gateway LiteLLM (`config.yaml`, `init_keys.py`), thư viện dùng chung `shared/` (JWT HS256, RBAC permissions, Postgres/HTTP helpers), 3 MCP server (`mcp-data`, `mcp-knowledge`, `mcp-actions`), và A2A `research-agent`.
 - **Nguyễn Đức Trọng (`2A202603367`, `trongnguyen104`)**: `sandbox-runner` (Docker SDK cô lập không mạng, read-only, cap_drop, timeout) và `agent-api` (8 endpoint, LangGraph Postgres checkpointer, HITL `interrupt()`, idempotency, RBAC lớp 1, System Prompt chống injection, Langfuse callback).
