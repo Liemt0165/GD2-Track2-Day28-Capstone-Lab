@@ -15,7 +15,7 @@ Nền tảng trợ lý dữ liệu nội bộ đầy đủ 4 mặt phẳng (Dữ
 
 ```bash
 # 1. Clone repo & điền API key LLM (OpenRouter / OpenAI / DeepInfra / Anthropic...)
-git clone https://github.com/Liemt0165/GD2-Track2-Day28-Capstone-Lab.git && cd GD2-Track2-Day28-Capstone-Lab
+git clone https://github.com/Liemt0165/K5-Track2-DAY28-nhom4nguoi-Capstone-Lab.git && cd K5-Track2-DAY28-nhom4nguoi-Capstone-Lab
 printf "LLM_API_KEY=<YOUR_KEY>\nLLM_MODEL=<PROVIDER/MODEL>\n" > .llm.env && chmod 600 .llm.env
 
 # 2. Dựng toàn bộ 22 container từ máy trống (tự sinh .env, tải model embedding, chờ healthy & seed dữ liệu)
