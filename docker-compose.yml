@@ -543,6 +543,8 @@ services:
   agent-api:
     build:
       context: ./services/agent-api
+      additional_contexts:
+        shared: ./shared
     profiles: ["agents"]
     depends_on:
       postgres:
