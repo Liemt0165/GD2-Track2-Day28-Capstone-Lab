@@ -54,7 +54,7 @@
       "title": "Chi phi LLM (USD)",
       "gridPos": { "x": 20, "y": 0, "w": 4, "h": 4 },
       "datasource": { "type": "prometheus", "uid": "prometheus" },
-      "targets": [{ "expr": "sum(litellm_spend_metric)", "legendFormat": "Spend USD", "refId": "A" }]
+      "targets": [{ "expr": "sum(litellm_spend_metric_total)", "legendFormat": "Spend USD", "refId": "A" }]
     },
     {
       "id": 7,
@@ -82,8 +82,8 @@
       "gridPos": { "x": 0, "y": 10, "w": 12, "h": 6 },
       "datasource": { "type": "prometheus", "uid": "prometheus" },
       "targets": [
-        { "expr": "sum(rate(litellm_input_tokens_metric[5m]))", "legendFormat": "Input tokens/s", "refId": "A" },
-        { "expr": "sum(rate(litellm_output_tokens_metric[5m]))", "legendFormat": "Output tokens/s", "refId": "B" }
+        { "expr": "sum(rate(litellm_input_tokens_metric_total[5m]))", "legendFormat": "Input tokens/s", "refId": "A" },
+        { "expr": "sum(rate(litellm_output_tokens_metric_total[5m]))", "legendFormat": "Output tokens/s", "refId": "B" }
       ]
     },
     {
@@ -125,6 +125,22 @@
       "gridPos": { "x": 12, "y": 22, "w": 12, "h": 6 },
       "datasource": { "type": "prometheus", "uid": "prometheus" },
       "targets": [{ "expr": "sum by (outcome) (increase(day28_a2a_tasks_total[15m]))", "legendFormat": "{{outcome}}", "refId": "A" }]
+    },
+    {
+      "id": 15,
+      "type": "timeseries",
+      "title": "Goi tool MCP theo ten",
+      "gridPos": { "x": 0, "y": 28, "w": 12, "h": 6 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [{ "expr": "sum by (tool, outcome) (increase(day28_mcp_tool_calls_total[15m]))", "legendFormat": "{{tool}} ({{outcome}})", "refId": "A" }]
+    },
+    {
+      "id": 16,
+      "type": "timeseries",
+      "title": "MCP bi tu choi (lop 2) theo Role & Tool",
+      "gridPos": { "x": 12, "y": 28, "w": 12, "h": 6 },
+      "datasource": { "type": "prometheus", "uid": "prometheus" },
+      "targets": [{ "expr": "sum by (tool, role) (increase(day28_mcp_tool_denied_total[15m]))", "legendFormat": "{{role}}:{{tool}}", "refId": "A" }]
     }
   ]
 }
