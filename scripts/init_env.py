@@ -27,7 +27,7 @@ def generate_value(key: str) -> str:
         return f"pk-lf-{secrets.token_hex(16)}"
     if key == "LANGFUSE_INIT_PROJECT_SECRET_KEY":
         return f"sk-lf-{secrets.token_hex(16)}"
-    if key in ("LITELLM_MASTER_KEY", "LITELLM_AGENT_KEY", "LITELLM_RESEARCH_KEY"):
+    if key.startswith("LITELLM_") and key.endswith("_KEY") and key != "LITELLM_SALT_KEY":
         return f"sk-vin-{secrets.token_hex(16)}"
     return secrets.token_hex(16)
 

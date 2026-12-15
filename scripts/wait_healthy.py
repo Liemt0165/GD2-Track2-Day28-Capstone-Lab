@@ -11,7 +11,7 @@ import time
 import urllib.error
 import urllib.request
 
-ONE_SHOT_SERVICES = {"register-cdc"}
+ONE_SHOT_SERVICES = {"register-cdc", "litellm-init-keys"}
 
 
 def list_containers(profiles: list[str]) -> list[dict]:

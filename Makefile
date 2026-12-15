@@ -17,11 +17,11 @@ up-obs: init-env
 	docker compose --profile observability up -d --build
 	@$(PYTHON) scripts/wait_healthy.py --profile observability --timeout 180
 
-up-core: init-env
+up-core: init-env models
 	docker compose --profile core up -d --build
 	@$(PYTHON) scripts/wait_healthy.py --profile core --timeout 180
 
-up-data: init-env
+up-data: init-env models
 	docker compose --profile core --profile data up -d --build
 	@$(PYTHON) scripts/wait_healthy.py --profile core --profile data --timeout 240
 
