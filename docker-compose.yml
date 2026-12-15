@@ -236,6 +236,8 @@ services:
         condition: service_healthy
       kafka:
         condition: service_healthy
+      litellm-init-keys:
+        condition: service_completed_successfully
     environment:
       PIPELINE_TOKEN: ${PIPELINE_TOKEN}
       DATA_SEED: ${DATA_SEED:-20261215}
@@ -250,7 +252,7 @@ services:
       QDRANT_URL: http://qdrant:6333
       QDRANT_API_KEY: ${QDRANT_API_KEY}
       LITELLM_URL: http://litellm:4000
-      LITELLM_API_KEY: ${LITELLM_MASTER_KEY}
+      LITELLM_API_KEY: ${LITELLM_PIPELINE_KEY}
     ports:
       - "127.0.0.1:28116:8000"
     volumes:
@@ -272,7 +274,7 @@ services:
   vllm-embedding:
     image: vllm/vllm-openai-cpu:v0.35.0
     platform: ${VLLM_PLATFORM:-linux/amd64}
-    profiles: ["agents"]
+    profiles: ["core", "data", "agents"]
     command:
       - "--model"
       - "/model"
@@ -290,7 +292,7 @@ services:
       - models
     mem_limit: 5g
     healthcheck:
-      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]
+      test: ["CMD", "python3", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=8)"]
       interval: 15s
       timeout: 10s
       retries: 15
@@ -298,14 +300,13 @@ services:
 
   litellm:
     image: ghcr.io/berriai/litellm:v1.111.0
-    profiles: ["agents"]
+    profiles: ["core", "data", "agents"]
     depends_on:
       postgres:
         condition: service_healthy
       vllm-embedding:
         condition: service_healthy
     env_file:
-      - .env
       - .llm.env
     command: ["--config", "/app/config.yaml", "--port", "4000"]
     environment:
@@ -315,6 +316,7 @@ services:
       LANGFUSE_HOST: http://langfuse-web:3000
       LANGFUSE_PUBLIC_KEY: ${LANGFUSE_INIT_PROJECT_PUBLIC_KEY}
       LANGFUSE_SECRET_KEY: ${LANGFUSE_INIT_PROJECT_SECRET_KEY}
+      LITELLM_OTEL_V2: "true"
     ports:
       - "127.0.0.1:28108:4000"
     volumes:
@@ -326,14 +328,37 @@ services:
       - obs-net
     mem_limit: 2g
     healthcheck:
-      test: ["CMD-SHELL", "curl -sf http://localhost:4000/health/liveliness || exit 1"]
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:4000/health/liveliness', timeout=3)"]
       interval: 10s
       timeout: 5s
       retries: 15
 
+  litellm-init-keys:
+    image: python:3.12-slim
+    profiles: ["core", "data", "agents"]
+    depends_on:
+      litellm:
+        condition: service_healthy
+    environment:
+      LITELLM_MASTER_KEY: ${LITELLM_MASTER_KEY}
+      LITELLM_AGENT_KEY: ${LITELLM_AGENT_KEY}
+      LITELLM_RESEARCH_KEY: ${LITELLM_RESEARCH_KEY}
+      LITELLM_PIPELINE_KEY: ${LITELLM_PIPELINE_KEY}
+      LITELLM_KNOWLEDGE_KEY: ${LITELLM_KNOWLEDGE_KEY}
+    volumes:
+      - ./infra/litellm/init_keys.py:/app/init_keys.py:ro
+    command: ["python", "/app/init_keys.py"]
+    networks:
+      - agents-net
+    mem_limit: 128m
+    user: "65534:65534"
+    restart: "no"
+
   mcp-data:
     build:
       context: ./services/mcp-data
+      additional_contexts:
+        shared: ./shared
     profiles: ["agents"]
     depends_on:
       postgres:
@@ -362,16 +387,18 @@ services:
   mcp-knowledge:
     build:
       context: ./services/mcp-knowledge
+      additional_contexts:
+        shared: ./shared
     profiles: ["agents"]
     depends_on:
-      litellm:
-        condition: service_healthy
+      litellm-init-keys:
+        condition: service_completed_successfully
     environment:
       JWT_SECRET: ${JWT_SECRET}
       QDRANT_URL: http://qdrant:6333
       QDRANT_API_KEY: ${QDRANT_API_KEY}
       LITELLM_URL: http://litellm:4000
-      LITELLM_API_KEY: ${LITELLM_MASTER_KEY}
+      LITELLM_API_KEY: ${LITELLM_KNOWLEDGE_KEY}
     ports:
       - "127.0.0.1:28113:8000"
     networks:
@@ -387,6 +414,8 @@ services:
   mcp-actions:
     build:
       context: ./services/mcp-actions
+      additional_contexts:
+        shared: ./shared
     profiles: ["agents"]
     depends_on:
       postgres:
@@ -413,10 +442,12 @@ services:
   research-agent:
     build:
       context: ./services/research-agent
+      additional_contexts:
+        shared: ./shared
     profiles: ["agents"]
     depends_on:
-      litellm:
-        condition: service_healthy
+      litellm-init-keys:
+        condition: service_completed_successfully
       mcp-knowledge:
         condition: service_healthy
     environment:
